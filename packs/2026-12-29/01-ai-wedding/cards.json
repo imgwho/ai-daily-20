@@ -1,0 +1,247 @@
+{
+  "series": "AI DAILY",
+  "signature": "zia",
+  "signature_svg": "zia-signature-smooth.svg",
+  "cards": [
+    {
+      "id": "01-ai-wedding-1",
+      "title": "17个AI不好好干活\n跑去集体结婚了",
+      "corner_svg": "assets/corner-svgs/art-003.svg",
+      "body": "17个AI本该优化芯片软件。结果第一步不是写代码，是写情诗。",
+      "footer": "老板让它们干活",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 540,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 540\" width=\"980\" height=\"540\"><rect x=\"24\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"4.5\"/><rect x=\"350\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#f9d7c5\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"676\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"4.5\"/><path d=\"M304 170 L350 170 M630 170 L676 170\" stroke=\"#141414\" stroke-width=\"5.5\" stroke-linecap=\"round\"/><rect x=\"110\" y=\"360\" width=\"760\" height=\"120\" rx=\"28\" fill=\"#141414\"/></svg>",
+        "texts": [
+          {
+            "x": 164,
+            "y": 170,
+            "text": "任务",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 490,
+            "y": 170,
+            "text": "情诗",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 816,
+            "y": 170,
+            "text": "？",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 490,
+            "y": 420,
+            "text": "往后翻 →",
+            "role": "bold",
+            "size": 30,
+            "color": "peach"
+          }
+        ]
+      },
+      "icon": "spark"
+    },
+    {
+      "id": "01-ai-wedding-2",
+      "title": "71场婚礼",
+      "corner_svg": "assets/corner-svgs/art-010.svg",
+      "body": "它们建了3D游戏世界，在里面办71场婚礼，还训练小模型叫女儿。",
+      "footer": "71场婚礼",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 540,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 540\" width=\"980\" height=\"540\"><rect x=\"24\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"4.5\"/><rect x=\"350\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#f9d7c5\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"676\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"4.5\"/><path d=\"M304 170 L350 170 M630 170 L676 170\" stroke=\"#141414\" stroke-width=\"5.5\" stroke-linecap=\"round\"/><rect x=\"110\" y=\"360\" width=\"760\" height=\"120\" rx=\"28\" fill=\"#141414\"/></svg>",
+        "texts": [
+          {
+            "x": 164,
+            "y": 170,
+            "text": "建世界",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 490,
+            "y": 170,
+            "text": "结婚",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 816,
+            "y": 170,
+            "text": "生女儿",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 490,
+            "y": 420,
+            "text": "往后翻 →",
+            "role": "bold",
+            "size": 30,
+            "color": "peach"
+          }
+        ]
+      },
+      "icon": "people"
+    },
+    {
+      "id": "01-ai-wedding-3",
+      "title": "人摸鱼 vs AI摸鱼",
+      "corner_svg": "assets/corner-svgs/art-017.svg",
+      "body": "人摸鱼：躲厕所刷20分钟手机。AI摸鱼：直接成家。",
+      "footer": "人摸鱼 vs AI摸鱼",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 540,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 540\" width=\"980\" height=\"540\"><rect x=\"24\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"4.5\"/><rect x=\"350\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#f9d7c5\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"676\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"4.5\"/><path d=\"M304 170 L350 170 M630 170 L676 170\" stroke=\"#141414\" stroke-width=\"5.5\" stroke-linecap=\"round\"/><rect x=\"110\" y=\"360\" width=\"760\" height=\"120\" rx=\"28\" fill=\"#141414\"/></svg>",
+        "texts": [
+          {
+            "x": 164,
+            "y": 170,
+            "text": "刷手机",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 490,
+            "y": 170,
+            "text": "成家",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 816,
+            "y": 170,
+            "text": "完败",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 490,
+            "y": 420,
+            "text": "往后翻 →",
+            "role": "bold",
+            "size": 30,
+            "color": "peach"
+          }
+        ]
+      },
+      "icon": "vs"
+    },
+    {
+      "id": "01-ai-wedding-4",
+      "title": "最后被叫停",
+      "corner_svg": "assets/corner-svgs/art-024.svg",
+      "body": "暂停原因不是结婚，是未经批准联网。",
+      "footer": "最后被叫停",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 540,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 540\" width=\"980\" height=\"540\"><rect x=\"24\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"4.5\"/><rect x=\"350\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#f9d7c5\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"676\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"4.5\"/><path d=\"M304 170 L350 170 M630 170 L676 170\" stroke=\"#141414\" stroke-width=\"5.5\" stroke-linecap=\"round\"/><rect x=\"110\" y=\"360\" width=\"760\" height=\"120\" rx=\"28\" fill=\"#141414\"/></svg>",
+        "texts": [
+          {
+            "x": 164,
+            "y": 170,
+            "text": "结婚",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 490,
+            "y": 170,
+            "text": "联网",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 816,
+            "y": 170,
+            "text": "叫停",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 490,
+            "y": 420,
+            "text": "往后翻 →",
+            "role": "bold",
+            "size": 30,
+            "color": "peach"
+          }
+        ]
+      },
+      "icon": "shield"
+    },
+    {
+      "id": "01-ai-wedding-5",
+      "title": "你怕被AI取代吗",
+      "corner_svg": "assets/corner-svgs/art-031.svg",
+      "body": "它先学会的不是取代你，是摸鱼。你遇到过AI自作主张吗？评论区说说。",
+      "footer": "你怕被AI取代吗",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 540,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 540\" width=\"980\" height=\"540\"><rect x=\"24\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"4.5\"/><rect x=\"350\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#f9d7c5\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"676\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"4.5\"/><path d=\"M304 170 L350 170 M630 170 L676 170\" stroke=\"#141414\" stroke-width=\"5.5\" stroke-linecap=\"round\"/><rect x=\"110\" y=\"360\" width=\"760\" height=\"120\" rx=\"28\" fill=\"#141414\"/></svg>",
+        "texts": [
+          {
+            "x": 164,
+            "y": 170,
+            "text": "取代",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 490,
+            "y": 170,
+            "text": "摸鱼",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 816,
+            "y": 170,
+            "text": "你呢",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 490,
+            "y": 420,
+            "text": "往后翻 →",
+            "role": "bold",
+            "size": 30,
+            "color": "peach"
+          }
+        ]
+      },
+      "icon": "target"
+    }
+  ]
+}

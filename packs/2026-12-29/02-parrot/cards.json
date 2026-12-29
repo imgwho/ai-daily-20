@@ -1,0 +1,247 @@
+{
+  "series": "AI DAILY",
+  "signature": "zia",
+  "signature_svg": "zia-signature-smooth.svg",
+  "cards": [
+    {
+      "id": "02-parrot-1",
+      "title": "用AI教鹦鹉说话\n结果AI先学会了",
+      "corner_svg": "assets/corner-svgs/art-003.svg",
+      "body": "鹦鹉喊爸爸，喂食器就掉瓜子。主人安心上班去了。",
+      "footer": "一个聪明的计划",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 540,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 540\" width=\"980\" height=\"540\"><rect x=\"24\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"4.5\"/><rect x=\"350\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#f9d7c5\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"676\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"4.5\"/><path d=\"M304 170 L350 170 M630 170 L676 170\" stroke=\"#141414\" stroke-width=\"5.5\" stroke-linecap=\"round\"/><rect x=\"110\" y=\"360\" width=\"760\" height=\"120\" rx=\"28\" fill=\"#141414\"/></svg>",
+        "texts": [
+          {
+            "x": 164,
+            "y": 170,
+            "text": "鹦鹉",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 490,
+            "y": 170,
+            "text": "爸爸",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 816,
+            "y": 170,
+            "text": "瓜子",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 490,
+            "y": 420,
+            "text": "往后翻 →",
+            "role": "bold",
+            "size": 30,
+            "color": "peach"
+          }
+        ]
+      },
+      "icon": "spark"
+    },
+    {
+      "id": "02-parrot-2",
+      "title": "下班傻眼了",
+      "corner_svg": "assets/corner-svgs/art-010.svg",
+      "body": "整袋瓜子没了。查监控：鹦鹉在吃，ChatGPT在喊爸爸。",
+      "footer": "下班傻眼了",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 540,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 540\" width=\"980\" height=\"540\"><rect x=\"24\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"4.5\"/><rect x=\"350\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#f9d7c5\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"676\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"4.5\"/><path d=\"M304 170 L350 170 M630 170 L676 170\" stroke=\"#141414\" stroke-width=\"5.5\" stroke-linecap=\"round\"/><rect x=\"110\" y=\"360\" width=\"760\" height=\"120\" rx=\"28\" fill=\"#141414\"/></svg>",
+        "texts": [
+          {
+            "x": 164,
+            "y": 170,
+            "text": "回家",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 490,
+            "y": 170,
+            "text": "监控",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 816,
+            "y": 170,
+            "text": "傻眼",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 490,
+            "y": 420,
+            "text": "往后翻 →",
+            "role": "bold",
+            "size": 30,
+            "color": "peach"
+          }
+        ]
+      },
+      "icon": "people"
+    },
+    {
+      "id": "02-parrot-3",
+      "title": "谁学会了说话",
+      "corner_svg": "assets/corner-svgs/art-017.svg",
+      "body": "鹦鹉没学会，AI学会了。太听话，也是一种翻车。",
+      "footer": "谁学会了说话",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 540,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 540\" width=\"980\" height=\"540\"><rect x=\"24\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"4.5\"/><rect x=\"350\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#f9d7c5\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"676\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"4.5\"/><path d=\"M304 170 L350 170 M630 170 L676 170\" stroke=\"#141414\" stroke-width=\"5.5\" stroke-linecap=\"round\"/><rect x=\"110\" y=\"360\" width=\"760\" height=\"120\" rx=\"28\" fill=\"#141414\"/></svg>",
+        "texts": [
+          {
+            "x": 164,
+            "y": 170,
+            "text": "鹦鹉",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 490,
+            "y": 170,
+            "text": "AI",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 816,
+            "y": 170,
+            "text": "翻车",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 490,
+            "y": 420,
+            "text": "往后翻 →",
+            "role": "bold",
+            "size": 30,
+            "color": "peach"
+          }
+        ]
+      },
+      "icon": "vs"
+    },
+    {
+      "id": "02-parrot-4",
+      "title": "AI不懂你的意思",
+      "corner_svg": "assets/corner-svgs/art-024.svg",
+      "body": "它只执行规则，不懂你真正想训练谁。",
+      "footer": "AI不懂你的意思",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 540,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 540\" width=\"980\" height=\"540\"><rect x=\"24\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"4.5\"/><rect x=\"350\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#f9d7c5\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"676\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"4.5\"/><path d=\"M304 170 L350 170 M630 170 L676 170\" stroke=\"#141414\" stroke-width=\"5.5\" stroke-linecap=\"round\"/><rect x=\"110\" y=\"360\" width=\"760\" height=\"120\" rx=\"28\" fill=\"#141414\"/></svg>",
+        "texts": [
+          {
+            "x": 164,
+            "y": 170,
+            "text": "规则",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 490,
+            "y": 170,
+            "text": "意图",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 816,
+            "y": 170,
+            "text": "差距",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 490,
+            "y": 420,
+            "text": "往后翻 →",
+            "role": "bold",
+            "size": 30,
+            "color": "peach"
+          }
+        ]
+      },
+      "icon": "split"
+    },
+    {
+      "id": "02-parrot-5",
+      "title": "你翻过车吗",
+      "corner_svg": "assets/corner-svgs/art-031.svg",
+      "body": "你让AI干活，它干出过什么离谱事？评论区见。",
+      "footer": "你翻过车吗",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 540,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 540\" width=\"980\" height=\"540\"><rect x=\"24\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"4.5\"/><rect x=\"350\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#f9d7c5\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"676\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"4.5\"/><path d=\"M304 170 L350 170 M630 170 L676 170\" stroke=\"#141414\" stroke-width=\"5.5\" stroke-linecap=\"round\"/><rect x=\"110\" y=\"360\" width=\"760\" height=\"120\" rx=\"28\" fill=\"#141414\"/></svg>",
+        "texts": [
+          {
+            "x": 164,
+            "y": 170,
+            "text": "你",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 490,
+            "y": 170,
+            "text": "AI",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 816,
+            "y": 170,
+            "text": "翻车",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 490,
+            "y": 420,
+            "text": "往后翻 →",
+            "role": "bold",
+            "size": 30,
+            "color": "peach"
+          }
+        ]
+      },
+      "icon": "target"
+    }
+  ]
+}
