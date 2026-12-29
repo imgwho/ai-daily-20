@@ -1,0 +1,266 @@
+{
+  "series": "AI DAILY",
+  "signature": "zia",
+  "signature_svg": "zia-signature-smooth.svg",
+  "cards": [
+    {
+      "id": "02-somebodygpt-1",
+      "title": "真人假装AI答题\n网站爆火",
+      "corner_svg": "assets/corner-svgs/art-003.svg",
+      "body": "全行业让AI取代人，它偏让人类取代AI。 往后翻，每一页都有细节、数字和讨论问题。",
+      "footer": "AI DAILY",
+      "illustration": {
+        "kind": "embed_image",
+        "image_path": "/home/hatch/workspace/ai-daily-20/packs/2026-12-30/02-somebodygpt/assets/media-generation-eye-catching-warm-editorial-il-0-bdc0a856-3952-4b24-b557-309d392afcef.webp",
+        "width": 978,
+        "crop": [
+          0,
+          0.12,
+          1,
+          0.88
+        ]
+      },
+      "icon": "spark"
+    },
+    {
+      "id": "02-somebodygpt-2",
+      "title": "玩法很简单",
+      "corner_svg": "assets/corner-svgs/art-014.svg",
+      "body": "提问像问ChatGPT，真人60秒抢答，答不出还能画画。新人25分，不用注册邮箱就能玩。",
+      "footer": "60秒",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 780,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 780\" width=\"980\" height=\"780\"><rect x=\"10\" y=\"10\" width=\"960\" height=\"600\" rx=\"40\" fill=\"#ccdccd\"/><circle cx=\"208\" cy=\"468\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"468\" cy=\"328\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"903\" cy=\"261\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"867\" cy=\"564\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"557\" cy=\"580\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"847\" cy=\"43\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"419\" cy=\"478\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"188\" cy=\"277\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"750\" cy=\"83\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"796\" cy=\"456\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"492\" cy=\"74\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"593\" cy=\"549\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"158\" cy=\"417\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"198\" cy=\"130\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"868\" cy=\"60\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"204\" cy=\"391\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"536\" cy=\"194\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"721\" cy=\"78\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"926\" cy=\"280\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"838\" cy=\"242\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"729\" cy=\"112\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"613\" cy=\"527\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"886\" cy=\"437\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"389\" cy=\"189\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"459\" cy=\"338\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"502\" cy=\"553\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"365\" cy=\"536\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"312\" cy=\"67\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"202\" cy=\"547\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"543\" cy=\"111\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"653\" cy=\"574\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"625\" cy=\"366\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"677\" cy=\"155\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"725\" cy=\"214\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"396\" cy=\"380\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"820\" cy=\"353\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"145\" cy=\"212\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"873\" cy=\"218\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"423\" cy=\"203\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"77\" cy=\"572\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"287\" cy=\"456\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"799\" cy=\"54\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"880\" cy=\"90\" r=\"55\" fill=\"#f9d7c5\"/><circle cx=\"90\" cy=\"540\" r=\"70\" fill=\"#f9d7c5\"/><path d=\"M90 330 H890\" stroke=\"#141414\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"330\" r=\"58\" fill=\"#f9d7c5\" stroke=\"#141414\" stroke-width=\"5\"/><path d=\"M150 272 V180 M150 388 V470\" stroke=\"#141414\" stroke-width=\"4\" stroke-dasharray=\"8 8\"/><circle cx=\"380\" cy=\"330\" r=\"58\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"5\"/><path d=\"M380 272 V180 M380 388 V470\" stroke=\"#141414\" stroke-width=\"4\" stroke-dasharray=\"8 8\"/><circle cx=\"610\" cy=\"330\" r=\"58\" fill=\"#e88ca0\" stroke=\"#141414\" stroke-width=\"5\"/><path d=\"M610 272 V180 M610 388 V470\" stroke=\"#141414\" stroke-width=\"4\" stroke-dasharray=\"8 8\"/><circle cx=\"840\" cy=\"330\" r=\"58\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"5\"/><path d=\"M840 272 V180 M840 388 V470\" stroke=\"#141414\" stroke-width=\"4\" stroke-dasharray=\"8 8\"/><g transform=\"translate(850,145) scale(0.65)\"><rect x=\"-58\" y=\"-105\" width=\"116\" height=\"215\" rx=\"24\" fill=\"#141414\"/><rect x=\"-46\" y=\"-88\" width=\"92\" height=\"168\" rx=\"14\" fill=\"#ccdccd\"/><circle cx=\"0\" cy=\"94\" r=\"8\" fill=\"#f8f5ee\"/></g><g transform=\"translate(135,150) scale(0.8)\"><path d=\"M-52 125 Q-45 45 0 40 Q45 45 52 125Z\" fill=\"#e88ca0\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"0\" cy=\"-18\" r=\"52\" fill=\"#f2cc8f\" stroke=\"#141414\" stroke-width=\"5\"/><path d=\"M-52 -28 Q-40 -82 8 -78 Q55 -72 50 -20 Q28 -52 -8 -48 Q-38 -44 -52 -28Z\" fill=\"#3d405b\"/><circle cx=\"-17\" cy=\"-20\" r=\"5\" fill=\"#141414\"/><circle cx=\"17\" cy=\"-20\" r=\"5\" fill=\"#141414\"/><path d=\"M-13 2 Q0 12 13 2\" fill=\"none\" stroke=\"#141414\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"-32\" cy=\"-2\" r=\"9\" fill=\"#f9d7c5\"/><circle cx=\"32\" cy=\"-2\" r=\"9\" fill=\"#f9d7c5\"/><path d=\"M-48 75 Q-88 60 -82 18 M48 75 Q88 55 80 12\" fill=\"none\" stroke=\"#141414\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><rect x=\"10\" y=\"618\" width=\"960\" height=\"142\" rx=\"40\" fill=\"#141414\"/><circle cx=\"120\" cy=\"690\" r=\"34\" fill=\"#f9d7c5\"/><circle cx=\"860\" cy=\"690\" r=\"34\" fill=\"#ccdccd\"/><path d=\"M210 690 H770\" stroke=\"#f9d7c5\" stroke-width=\"6\" stroke-dasharray=\"14 12\" stroke-linecap=\"round\"/></svg>",
+        "texts": [
+          {
+            "x": 150,
+            "y": 330,
+            "text": "提问",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 150,
+            "y": 150,
+            "text": "像问ChatGPT",
+            "role": "regular",
+            "size": 24,
+            "color": "sec"
+          },
+          {
+            "x": 380,
+            "y": 330,
+            "text": "60秒",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 380,
+            "y": 505,
+            "text": "真人抢答",
+            "role": "regular",
+            "size": 24,
+            "color": "sec"
+          },
+          {
+            "x": 610,
+            "y": 330,
+            "text": "画画",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 610,
+            "y": 150,
+            "text": "也能交卷",
+            "role": "regular",
+            "size": 24,
+            "color": "sec"
+          },
+          {
+            "x": 840,
+            "y": 330,
+            "text": "25分",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 840,
+            "y": 505,
+            "text": "新人初始分",
+            "role": "regular",
+            "size": 24,
+            "color": "sec"
+          }
+        ]
+      },
+      "icon": "route"
+    },
+    {
+      "id": "02-somebodygpt-3",
+      "title": "真人 vs AI",
+      "corner_svg": "assets/corner-svgs/art-021.svg",
+      "body": "AI快、稳、没感情；真人慢、离谱、但有梗。你要的是正确答案，还是一个真人味？",
+      "footer": "谁更好",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 780,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 780\" width=\"980\" height=\"780\"><rect x=\"10\" y=\"10\" width=\"960\" height=\"600\" rx=\"40\" fill=\"#f9d7c5\"/><circle cx=\"183\" cy=\"288\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"667\" cy=\"497\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"758\" cy=\"163\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"707\" cy=\"393\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"277\" cy=\"315\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"367\" cy=\"223\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"741\" cy=\"480\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"89\" cy=\"61\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"310\" cy=\"358\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"234\" cy=\"224\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"636\" cy=\"102\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"374\" cy=\"382\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"228\" cy=\"442\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"839\" cy=\"567\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"326\" cy=\"317\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"748\" cy=\"229\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"90\" cy=\"390\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"73\" cy=\"469\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"558\" cy=\"331\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"459\" cy=\"446\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"229\" cy=\"354\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"422\" cy=\"446\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"65\" cy=\"344\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"649\" cy=\"579\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"815\" cy=\"580\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"130\" cy=\"132\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"404\" cy=\"140\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"839\" cy=\"452\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"901\" cy=\"241\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"284\" cy=\"450\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"138\" cy=\"509\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"215\" cy=\"70\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"425\" cy=\"397\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"376\" cy=\"405\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"235\" cy=\"494\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"104\" cy=\"177\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"796\" cy=\"246\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"750\" cy=\"143\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"239\" cy=\"460\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"887\" cy=\"191\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"511\" cy=\"84\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"550\" cy=\"576\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"880\" cy=\"90\" r=\"55\" fill=\"#f9d7c5\"/><circle cx=\"90\" cy=\"540\" r=\"70\" fill=\"#f9d7c5\"/><rect x=\"60\" y=\"80\" width=\"380\" height=\"450\" rx=\"34\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"540\" y=\"80\" width=\"380\" height=\"450\" rx=\"34\" fill=\"#141414\"/><circle cx=\"490\" cy=\"305\" r=\"58\" fill=\"#f9d7c5\" stroke=\"#141414\" stroke-width=\"5\"/><g transform=\"translate(250,330) scale(1.25)\"><rect x=\"-55\" y=\"30\" width=\"110\" height=\"95\" rx=\"28\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"0\" cy=\"-25\" r=\"58\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"-22\" rx=\"42\" ry=\"36\" fill=\"#141414\"/><circle cx=\"-16\" cy=\"-28\" r=\"7\" fill=\"#f9d7c5\"/><circle cx=\"16\" cy=\"-28\" r=\"7\" fill=\"#f9d7c5\"/><path d=\"M-14 -6 Q0 6 14 -6\" fill=\"none\" stroke=\"#f9d7c5\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M-55 60 Q-95 40 -90 5 M55 60 Q95 40 90 5\" fill=\"none\" stroke=\"#141414\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"72\" r=\"14\" fill=\"#e88ca0\" stroke=\"#141414\" stroke-width=\"4\"/></g><g transform=\"translate(730,320) scale(1.25)\"><path d=\"M-52 125 Q-45 45 0 40 Q45 45 52 125Z\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"0\" cy=\"-18\" r=\"52\" fill=\"#f2cc8f\" stroke=\"#141414\" stroke-width=\"5\"/><path d=\"M-52 -28 Q-40 -82 8 -78 Q55 -72 50 -20 Q28 -52 -8 -48 Q-38 -44 -52 -28Z\" fill=\"#3d405b\"/><circle cx=\"-17\" cy=\"-20\" r=\"5\" fill=\"#141414\"/><circle cx=\"17\" cy=\"-20\" r=\"5\" fill=\"#141414\"/><path d=\"M-13 2 Q0 12 13 2\" fill=\"none\" stroke=\"#141414\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"-32\" cy=\"-2\" r=\"9\" fill=\"#f9d7c5\"/><circle cx=\"32\" cy=\"-2\" r=\"9\" fill=\"#f9d7c5\"/><path d=\"M-48 75 Q-88 60 -82 18 M48 75 Q88 55 80 12\" fill=\"none\" stroke=\"#141414\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><rect x=\"620\" y=\"180\" width=\"260\" height=\"80\" rx=\"24\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"4.5\"/><path d=\"M660 260 l-8 28 l42 -28Z\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"4\"/><rect x=\"10\" y=\"618\" width=\"960\" height=\"142\" rx=\"40\" fill=\"#141414\"/><circle cx=\"120\" cy=\"690\" r=\"34\" fill=\"#f9d7c5\"/><circle cx=\"860\" cy=\"690\" r=\"34\" fill=\"#ccdccd\"/><path d=\"M210 690 H770\" stroke=\"#f9d7c5\" stroke-width=\"6\" stroke-dasharray=\"14 12\" stroke-linecap=\"round\"/></svg>",
+        "texts": [
+          {
+            "x": 250,
+            "y": 145,
+            "text": "AI答题",
+            "role": "bold",
+            "size": 32,
+            "color": "ink"
+          },
+          {
+            "x": 730,
+            "y": 145,
+            "text": "真人答题",
+            "role": "bold",
+            "size": 32,
+            "color": "peach"
+          },
+          {
+            "x": 490,
+            "y": 305,
+            "text": "VS",
+            "role": "bold",
+            "size": 34,
+            "color": "ink"
+          },
+          {
+            "x": 250,
+            "y": 485,
+            "text": "快、稳、没感情",
+            "role": "regular",
+            "size": 24,
+            "color": "sec"
+          },
+          {
+            "x": 730,
+            "y": 485,
+            "text": "慢、离谱、有梗",
+            "role": "regular",
+            "size": 24,
+            "color": "peach"
+          },
+          {
+            "x": 750,
+            "y": 215,
+            "text": "我画给你看",
+            "role": "bold",
+            "size": 25,
+            "color": "ink"
+          }
+        ]
+      },
+      "icon": "vs"
+    },
+    {
+      "id": "02-somebodygpt-4",
+      "title": "60秒抢答",
+      "corner_svg": "assets/corner-svgs/art-028.svg",
+      "body": "60秒必须答完，答题赚积分。压力之下真人会胡说，AI会一本正经胡说，谁更好笑？",
+      "footer": "抢答",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 780,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 780\" width=\"980\" height=\"780\"><rect x=\"10\" y=\"10\" width=\"960\" height=\"600\" rx=\"40\" fill=\"#ccdccd\"/><circle cx=\"838\" cy=\"336\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"57\" cy=\"354\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"428\" cy=\"406\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"783\" cy=\"236\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"495\" cy=\"54\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"675\" cy=\"505\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"148\" cy=\"127\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"550\" cy=\"471\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"564\" cy=\"481\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"829\" cy=\"98\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"841\" cy=\"76\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"417\" cy=\"216\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"261\" cy=\"411\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"818\" cy=\"417\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"328\" cy=\"361\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"127\" cy=\"525\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"775\" cy=\"534\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"850\" cy=\"498\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"697\" cy=\"207\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"858\" cy=\"222\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"371\" cy=\"572\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"636\" cy=\"157\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"140\" cy=\"476\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"621\" cy=\"322\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"327\" cy=\"378\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"418\" cy=\"335\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"352\" cy=\"505\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"263\" cy=\"304\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"149\" cy=\"162\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"854\" cy=\"544\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"376\" cy=\"185\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"646\" cy=\"142\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"211\" cy=\"500\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"97\" cy=\"466\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"63\" cy=\"206\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"743\" cy=\"53\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"864\" cy=\"98\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"495\" cy=\"135\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"56\" cy=\"426\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"237\" cy=\"77\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"310\" cy=\"517\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"241\" cy=\"510\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"880\" cy=\"90\" r=\"55\" fill=\"#f9d7c5\"/><circle cx=\"90\" cy=\"540\" r=\"70\" fill=\"#f9d7c5\"/><rect x=\"60\" y=\"80\" width=\"470\" height=\"340\" rx=\"36\" fill=\"#141414\"/><g transform=\"translate(750,300) scale(1.3)\"><path d=\"M-52 125 Q-45 45 0 40 Q45 45 52 125Z\" fill=\"#f2cc8f\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"0\" cy=\"-18\" r=\"52\" fill=\"#f2cc8f\" stroke=\"#141414\" stroke-width=\"5\"/><path d=\"M-52 -28 Q-40 -82 8 -78 Q55 -72 50 -20 Q28 -52 -8 -48 Q-38 -44 -52 -28Z\" fill=\"#3d405b\"/><circle cx=\"-17\" cy=\"-20\" r=\"5\" fill=\"#141414\"/><circle cx=\"17\" cy=\"-20\" r=\"5\" fill=\"#141414\"/><path d=\"M-13 2 Q0 12 13 2\" fill=\"none\" stroke=\"#141414\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"-32\" cy=\"-2\" r=\"9\" fill=\"#f9d7c5\"/><circle cx=\"32\" cy=\"-2\" r=\"9\" fill=\"#f9d7c5\"/><path d=\"M-48 75 Q-88 60 -82 18 M48 75 Q88 55 80 12\" fill=\"none\" stroke=\"#141414\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><g transform=\"translate(650,500) scale(0.7)\"><rect x=\"-58\" y=\"-105\" width=\"116\" height=\"215\" rx=\"24\" fill=\"#141414\"/><rect x=\"-46\" y=\"-88\" width=\"92\" height=\"168\" rx=\"14\" fill=\"#f9d7c5\"/><circle cx=\"0\" cy=\"94\" r=\"8\" fill=\"#f8f5ee\"/></g><path transform=\"translate(880,130) scale(1.3)\" d=\"M0 18 C-28 -8 -12 -34 0 -18 C12 -34 28 -8 0 18Z\" fill=\"#e88ca0\" stroke=\"#141414\" stroke-width=\"3.5\"/><rect x=\"10\" y=\"618\" width=\"960\" height=\"142\" rx=\"40\" fill=\"#141414\"/><circle cx=\"120\" cy=\"690\" r=\"34\" fill=\"#f9d7c5\"/><circle cx=\"860\" cy=\"690\" r=\"34\" fill=\"#ccdccd\"/><path d=\"M210 690 H770\" stroke=\"#f9d7c5\" stroke-width=\"6\" stroke-dasharray=\"14 12\" stroke-linecap=\"round\"/></svg>",
+        "texts": [
+          {
+            "x": 295,
+            "y": 245,
+            "text": "60秒",
+            "role": "bold",
+            "size": 92,
+            "color": "peach"
+          },
+          {
+            "x": 295,
+            "y": 340,
+            "text": "真人必须答完",
+            "role": "bold",
+            "size": 30,
+            "color": "peach"
+          },
+          {
+            "x": 750,
+            "y": 515,
+            "text": "答题赚积分",
+            "role": "regular",
+            "size": 24,
+            "color": "sec"
+          }
+        ]
+      },
+      "icon": "clock"
+    },
+    {
+      "id": "02-somebodygpt-5",
+      "title": "你选真人还是AI",
+      "corner_svg": "assets/corner-svgs/art-035.svg",
+      "body": "提问扣分、答题赚分，也要小心训练数据。真人会不会输给AI，评论区站队。",
+      "footer": "你选谁",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 780,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 780\" width=\"980\" height=\"780\"><rect x=\"10\" y=\"10\" width=\"960\" height=\"600\" rx=\"40\" fill=\"#f9d7c5\"/><circle cx=\"769\" cy=\"432\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"226\" cy=\"263\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"238\" cy=\"213\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"738\" cy=\"133\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"815\" cy=\"194\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"330\" cy=\"53\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"518\" cy=\"158\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"569\" cy=\"212\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"796\" cy=\"494\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"351\" cy=\"551\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"743\" cy=\"300\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"201\" cy=\"374\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"116\" cy=\"415\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"74\" cy=\"258\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"387\" cy=\"111\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"139\" cy=\"291\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"650\" cy=\"196\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"920\" cy=\"330\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"615\" cy=\"320\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"135\" cy=\"546\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"708\" cy=\"186\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"531\" cy=\"242\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"658\" cy=\"174\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"557\" cy=\"305\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"823\" cy=\"271\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"855\" cy=\"288\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"686\" cy=\"179\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"360\" cy=\"275\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"251\" cy=\"353\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"108\" cy=\"520\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"891\" cy=\"373\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"833\" cy=\"229\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"628\" cy=\"485\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"935\" cy=\"294\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"74\" cy=\"99\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"759\" cy=\"360\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"499\" cy=\"131\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"123\" cy=\"375\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"458\" cy=\"425\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"549\" cy=\"576\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"910\" cy=\"445\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"328\" cy=\"350\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"880\" cy=\"90\" r=\"55\" fill=\"#f9d7c5\"/><circle cx=\"90\" cy=\"540\" r=\"70\" fill=\"#f9d7c5\"/><rect x=\"90\" y=\"110\" width=\"520\" height=\"408\" rx=\"30\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"138\" cy=\"160\" r=\"22\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"4\"/><path d=\"M127 160 l8 9 l16 -20\" fill=\"none\" stroke=\"#141414\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"138\" cy=\"252\" r=\"22\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"4\"/><path d=\"M127 252 l8 9 l16 -20\" fill=\"none\" stroke=\"#141414\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"138\" cy=\"344\" r=\"22\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"4\"/><path d=\"M127 344 l8 9 l16 -20\" fill=\"none\" stroke=\"#141414\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"138\" cy=\"436\" r=\"22\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"4\"/><path d=\"M127 436 l8 9 l16 -20\" fill=\"none\" stroke=\"#141414\" stroke-width=\"5\" stroke-linecap=\"round\"/><g transform=\"translate(800,340) scale(1.15)\"><rect x=\"-55\" y=\"30\" width=\"110\" height=\"95\" rx=\"28\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"0\" cy=\"-25\" r=\"58\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"-22\" rx=\"42\" ry=\"36\" fill=\"#141414\"/><circle cx=\"-16\" cy=\"-28\" r=\"7\" fill=\"#f9d7c5\"/><circle cx=\"16\" cy=\"-28\" r=\"7\" fill=\"#f9d7c5\"/><path d=\"M-14 -6 Q0 6 14 -6\" fill=\"none\" stroke=\"#f9d7c5\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M-55 60 Q-95 40 -90 5 M55 60 Q95 40 90 5\" fill=\"none\" stroke=\"#141414\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"72\" r=\"14\" fill=\"#e88ca0\" stroke=\"#141414\" stroke-width=\"4\"/></g><rect x=\"640\" y=\"75\" width=\"300\" height=\"95\" rx=\"24\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"4.5\"/><path d=\"M680 170 l-8 28 l42 -28Z\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"4\"/><path transform=\"translate(890,510) scale(1.3)\" d=\"M0 18 C-28 -8 -12 -34 0 -18 C12 -34 28 -8 0 18Z\" fill=\"#e88ca0\" stroke=\"#141414\" stroke-width=\"3.5\"/><rect x=\"10\" y=\"618\" width=\"960\" height=\"142\" rx=\"40\" fill=\"#141414\"/><circle cx=\"120\" cy=\"690\" r=\"34\" fill=\"#f9d7c5\"/><circle cx=\"860\" cy=\"690\" r=\"34\" fill=\"#ccdccd\"/><path d=\"M210 690 H770\" stroke=\"#f9d7c5\" stroke-width=\"6\" stroke-dasharray=\"14 12\" stroke-linecap=\"round\"/></svg>",
+        "texts": [
+          {
+            "x": 375,
+            "y": 168,
+            "text": "提问扣积分",
+            "role": "bold",
+            "size": 27,
+            "color": "ink"
+          },
+          {
+            "x": 375,
+            "y": 260,
+            "text": "答题赚积分",
+            "role": "bold",
+            "size": 27,
+            "color": "ink"
+          },
+          {
+            "x": 375,
+            "y": 352,
+            "text": "不用注册邮箱",
+            "role": "bold",
+            "size": 27,
+            "color": "ink"
+          },
+          {
+            "x": 375,
+            "y": 444,
+            "text": "小心训练数据",
+            "role": "bold",
+            "size": 27,
+            "color": "ink"
+          },
+          {
+            "x": 790,
+            "y": 112,
+            "text": "真人会输给AI吗？",
+            "role": "bold",
+            "size": 26,
+            "color": "ink"
+          }
+        ]
+      },
+      "icon": "target"
+    }
+  ]
+}

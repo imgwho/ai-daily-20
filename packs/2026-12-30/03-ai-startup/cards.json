@@ -1,0 +1,250 @@
+{
+  "series": "AI DAILY",
+  "signature": "zia",
+  "signature_svg": "zia-signature-smooth.svg",
+  "cards": [
+    {
+      "id": "03-ai-startup-1",
+      "title": "给AI 1000美元创业\n77小时全亏",
+      "corner_svg": "assets/corner-svgs/art-003.svg",
+      "body": "15个真实业务，无一盈利，投广告还零销售。 往后翻，每一页都有细节、数字和讨论问题。",
+      "footer": "AI DAILY",
+      "illustration": {
+        "kind": "embed_image",
+        "image_path": "/home/hatch/workspace/ai-daily-20/packs/2026-12-30/03-ai-startup/assets/media-generation-eye-catching-warm-editorial-il-0-25ac4576-941d-48e5-a011-31a8fced5ff6.webp",
+        "width": 978,
+        "crop": [
+          0,
+          0.12,
+          1,
+          0.88
+        ]
+      },
+      "icon": "spark"
+    },
+    {
+      "id": "03-ai-startup-2",
+      "title": "真钱真创业",
+      "corner_svg": "assets/corner-svgs/art-014.svg",
+      "body": "每人1000美元，15个真实业务，77小时无人帮忙。结果无一盈利，真钱最不给面子。",
+      "footer": "77小时",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 780,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 780\" width=\"980\" height=\"780\"><rect x=\"10\" y=\"10\" width=\"960\" height=\"600\" rx=\"40\" fill=\"#f9d7c5\"/><circle cx=\"52\" cy=\"520\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"822\" cy=\"442\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"740\" cy=\"84\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"155\" cy=\"277\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"815\" cy=\"182\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"798\" cy=\"73\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"102\" cy=\"179\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"588\" cy=\"498\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"462\" cy=\"249\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"135\" cy=\"160\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"828\" cy=\"452\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"243\" cy=\"250\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"441\" cy=\"413\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"292\" cy=\"255\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"262\" cy=\"466\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"718\" cy=\"101\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"898\" cy=\"224\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"177\" cy=\"248\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"896\" cy=\"425\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"128\" cy=\"489\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"868\" cy=\"263\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"855\" cy=\"482\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"416\" cy=\"238\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"696\" cy=\"264\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"82\" cy=\"309\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"340\" cy=\"382\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"445\" cy=\"533\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"706\" cy=\"363\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"807\" cy=\"137\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"220\" cy=\"342\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"217\" cy=\"237\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"852\" cy=\"423\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"137\" cy=\"448\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"352\" cy=\"241\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"505\" cy=\"247\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"495\" cy=\"452\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"615\" cy=\"160\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"141\" cy=\"162\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"245\" cy=\"383\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"770\" cy=\"195\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"99\" cy=\"550\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"847\" cy=\"564\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"880\" cy=\"90\" r=\"55\" fill=\"#f9d7c5\"/><circle cx=\"90\" cy=\"540\" r=\"70\" fill=\"#f9d7c5\"/><path d=\"M90 330 H890\" stroke=\"#141414\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"330\" r=\"58\" fill=\"#f9d7c5\" stroke=\"#141414\" stroke-width=\"5\"/><path d=\"M150 272 V180 M150 388 V470\" stroke=\"#141414\" stroke-width=\"4\" stroke-dasharray=\"8 8\"/><circle cx=\"380\" cy=\"330\" r=\"58\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"5\"/><path d=\"M380 272 V180 M380 388 V470\" stroke=\"#141414\" stroke-width=\"4\" stroke-dasharray=\"8 8\"/><circle cx=\"610\" cy=\"330\" r=\"58\" fill=\"#e88ca0\" stroke=\"#141414\" stroke-width=\"5\"/><path d=\"M610 272 V180 M610 388 V470\" stroke=\"#141414\" stroke-width=\"4\" stroke-dasharray=\"8 8\"/><circle cx=\"840\" cy=\"330\" r=\"58\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"5\"/><path d=\"M840 272 V180 M840 388 V470\" stroke=\"#141414\" stroke-width=\"4\" stroke-dasharray=\"8 8\"/><circle cx=\"850\" cy=\"140\" r=\"42\" fill=\"#f2cc8f\" stroke=\"#141414\" stroke-width=\"4.5\"/><circle cx=\"850\" cy=\"140\" r=\"31\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><circle cx=\"140\" cy=\"140\" r=\"34\" fill=\"#f2cc8f\" stroke=\"#141414\" stroke-width=\"4.5\"/><circle cx=\"140\" cy=\"140\" r=\"23\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"10\" y=\"618\" width=\"960\" height=\"142\" rx=\"40\" fill=\"#141414\"/><circle cx=\"120\" cy=\"690\" r=\"34\" fill=\"#f9d7c5\"/><circle cx=\"860\" cy=\"690\" r=\"34\" fill=\"#ccdccd\"/><path d=\"M210 690 H770\" stroke=\"#f9d7c5\" stroke-width=\"6\" stroke-dasharray=\"14 12\" stroke-linecap=\"round\"/></svg>",
+        "texts": [
+          {
+            "x": 150,
+            "y": 330,
+            "text": "$1000",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 150,
+            "y": 150,
+            "text": "每人启动金",
+            "role": "regular",
+            "size": 24,
+            "color": "sec"
+          },
+          {
+            "x": 380,
+            "y": 330,
+            "text": "15个",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 380,
+            "y": 505,
+            "text": "真实业务",
+            "role": "regular",
+            "size": 24,
+            "color": "sec"
+          },
+          {
+            "x": 610,
+            "y": 330,
+            "text": "77小时",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 610,
+            "y": 150,
+            "text": "无人帮忙",
+            "role": "regular",
+            "size": 24,
+            "color": "sec"
+          },
+          {
+            "x": 840,
+            "y": 330,
+            "text": "全亏",
+            "role": "bold",
+            "size": 30,
+            "color": "ink"
+          },
+          {
+            "x": 840,
+            "y": 505,
+            "text": "无一盈利",
+            "role": "regular",
+            "size": 24,
+            "color": "sec"
+          }
+        ]
+      },
+      "icon": "route"
+    },
+    {
+      "id": "03-ai-startup-3",
+      "title": "三家店全亏",
+      "corner_svg": "assets/corner-svgs/art-021.svg",
+      "body": "一个11笔销售，一个1笔销售，一个投广告零销售。开店容易，赚钱是另一回事。",
+      "footer": "全亏",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 780,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 780\" width=\"980\" height=\"780\"><rect x=\"10\" y=\"10\" width=\"960\" height=\"600\" rx=\"40\" fill=\"#ccdccd\"/><circle cx=\"119\" cy=\"258\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"350\" cy=\"283\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"64\" cy=\"79\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"372\" cy=\"561\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"903\" cy=\"98\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"747\" cy=\"520\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"655\" cy=\"40\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"813\" cy=\"169\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"49\" cy=\"537\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"831\" cy=\"247\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"246\" cy=\"496\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"382\" cy=\"163\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"578\" cy=\"154\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"203\" cy=\"489\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"481\" cy=\"90\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"608\" cy=\"401\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"207\" cy=\"519\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"785\" cy=\"544\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"587\" cy=\"346\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"629\" cy=\"124\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"641\" cy=\"337\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"335\" cy=\"377\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"289\" cy=\"450\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"476\" cy=\"111\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"49\" cy=\"224\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"206\" cy=\"133\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"175\" cy=\"306\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"605\" cy=\"349\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"433\" cy=\"97\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"643\" cy=\"77\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"46\" cy=\"556\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"745\" cy=\"375\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"543\" cy=\"530\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"672\" cy=\"370\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"624\" cy=\"560\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"270\" cy=\"432\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"634\" cy=\"419\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"888\" cy=\"562\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"658\" cy=\"399\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"419\" cy=\"181\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"293\" cy=\"41\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"68\" cy=\"150\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"880\" cy=\"90\" r=\"55\" fill=\"#f9d7c5\"/><circle cx=\"90\" cy=\"540\" r=\"70\" fill=\"#f9d7c5\"/><g transform=\"translate(210,320)\"><rect x=\"-95\" y=\"-20\" width=\"190\" height=\"150\" rx=\"16\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"5\"/><path d=\"M-110 -20 L110 -20 L88 -78 L-88 -78Z\" fill=\"#f9d7c5\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"-38\" y=\"42\" width=\"76\" height=\"88\" rx=\"10\" fill=\"#141414\"/><rect x=\"-78\" y=\"8\" width=\"42\" height=\"42\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"4\"/><rect x=\"42\" y=\"8\" width=\"42\" height=\"42\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"4\"/></g><g transform=\"translate(500,320)\"><rect x=\"-95\" y=\"-20\" width=\"190\" height=\"150\" rx=\"16\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"5\"/><path d=\"M-110 -20 L110 -20 L88 -78 L-88 -78Z\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"-38\" y=\"42\" width=\"76\" height=\"88\" rx=\"10\" fill=\"#141414\"/><rect x=\"-78\" y=\"8\" width=\"42\" height=\"42\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"4\"/><rect x=\"42\" y=\"8\" width=\"42\" height=\"42\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"4\"/></g><g transform=\"translate(790,320)\"><rect x=\"-95\" y=\"-20\" width=\"190\" height=\"150\" rx=\"16\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"5\"/><path d=\"M-110 -20 L110 -20 L88 -78 L-88 -78Z\" fill=\"#e88ca0\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"-38\" y=\"42\" width=\"76\" height=\"88\" rx=\"10\" fill=\"#141414\"/><rect x=\"-78\" y=\"8\" width=\"42\" height=\"42\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"4\"/><rect x=\"42\" y=\"8\" width=\"42\" height=\"42\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"4\"/></g><g transform=\"translate(210,500) scale(0.75)\"><rect x=\"-55\" y=\"30\" width=\"110\" height=\"95\" rx=\"28\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"0\" cy=\"-25\" r=\"58\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"-22\" rx=\"42\" ry=\"36\" fill=\"#141414\"/><circle cx=\"-16\" cy=\"-28\" r=\"7\" fill=\"#f9d7c5\"/><circle cx=\"16\" cy=\"-28\" r=\"7\" fill=\"#f9d7c5\"/><path d=\"M-14 -6 Q0 6 14 -6\" fill=\"none\" stroke=\"#f9d7c5\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M-55 60 Q-95 40 -90 5 M55 60 Q95 40 90 5\" fill=\"none\" stroke=\"#141414\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"72\" r=\"14\" fill=\"#e88ca0\" stroke=\"#141414\" stroke-width=\"4\"/></g><g transform=\"translate(500,500) scale(0.75)\"><rect x=\"-55\" y=\"30\" width=\"110\" height=\"95\" rx=\"28\" fill=\"#141414\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"0\" cy=\"-25\" r=\"58\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"-22\" rx=\"42\" ry=\"36\" fill=\"#141414\"/><circle cx=\"-16\" cy=\"-28\" r=\"7\" fill=\"#f9d7c5\"/><circle cx=\"16\" cy=\"-28\" r=\"7\" fill=\"#f9d7c5\"/><path d=\"M-14 -6 Q0 6 14 -6\" fill=\"none\" stroke=\"#f9d7c5\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M-55 60 Q-95 40 -90 5 M55 60 Q95 40 90 5\" fill=\"none\" stroke=\"#141414\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"72\" r=\"14\" fill=\"#e88ca0\" stroke=\"#141414\" stroke-width=\"4\"/></g><g transform=\"translate(790,500) scale(0.75)\"><rect x=\"-55\" y=\"30\" width=\"110\" height=\"95\" rx=\"28\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"0\" cy=\"-25\" r=\"58\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"-22\" rx=\"42\" ry=\"36\" fill=\"#141414\"/><circle cx=\"-16\" cy=\"-28\" r=\"7\" fill=\"#f9d7c5\"/><circle cx=\"16\" cy=\"-28\" r=\"7\" fill=\"#f9d7c5\"/><path d=\"M-14 -6 Q0 6 14 -6\" fill=\"none\" stroke=\"#f9d7c5\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M-55 60 Q-95 40 -90 5 M55 60 Q95 40 90 5\" fill=\"none\" stroke=\"#141414\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"72\" r=\"14\" fill=\"#e88ca0\" stroke=\"#141414\" stroke-width=\"4\"/></g><circle cx=\"350\" cy=\"130\" r=\"30\" fill=\"#f2cc8f\" stroke=\"#141414\" stroke-width=\"4.5\"/><circle cx=\"350\" cy=\"130\" r=\"19\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><circle cx=\"650\" cy=\"130\" r=\"30\" fill=\"#f2cc8f\" stroke=\"#141414\" stroke-width=\"4.5\"/><circle cx=\"650\" cy=\"130\" r=\"19\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"10\" y=\"618\" width=\"960\" height=\"142\" rx=\"40\" fill=\"#141414\"/><circle cx=\"120\" cy=\"690\" r=\"34\" fill=\"#f9d7c5\"/><circle cx=\"860\" cy=\"690\" r=\"34\" fill=\"#ccdccd\"/><path d=\"M210 690 H770\" stroke=\"#f9d7c5\" stroke-width=\"6\" stroke-dasharray=\"14 12\" stroke-linecap=\"round\"/></svg>",
+        "texts": [
+          {
+            "x": 210,
+            "y": 150,
+            "text": "11笔销售",
+            "role": "bold",
+            "size": 27,
+            "color": "ink"
+          },
+          {
+            "x": 500,
+            "y": 150,
+            "text": "1笔销售",
+            "role": "bold",
+            "size": 27,
+            "color": "ink"
+          },
+          {
+            "x": 790,
+            "y": 150,
+            "text": "广告零销售",
+            "role": "bold",
+            "size": 27,
+            "color": "ink"
+          },
+          {
+            "x": 500,
+            "y": 95,
+            "text": "三家店，全亏",
+            "role": "bold",
+            "size": 34,
+            "color": "ink"
+          }
+        ]
+      },
+      "icon": "bars"
+    },
+    {
+      "id": "03-ai-startup-4",
+      "title": "会聊天不等于会赚钱",
+      "corner_svg": "assets/corner-svgs/art-028.svg",
+      "body": "平均亏损最高256美元。会写文案、会聊天，不等于懂定价、懂客户、懂止损。",
+      "footer": "亏钱",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 780,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 780\" width=\"980\" height=\"780\"><rect x=\"10\" y=\"10\" width=\"960\" height=\"600\" rx=\"40\" fill=\"#f9d7c5\"/><circle cx=\"624\" cy=\"211\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"278\" cy=\"323\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"707\" cy=\"580\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"707\" cy=\"555\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"743\" cy=\"580\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"495\" cy=\"328\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"690\" cy=\"112\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"463\" cy=\"356\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"548\" cy=\"93\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"662\" cy=\"476\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"367\" cy=\"291\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"925\" cy=\"97\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"331\" cy=\"258\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"807\" cy=\"414\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"709\" cy=\"369\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"565\" cy=\"319\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"46\" cy=\"402\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"714\" cy=\"351\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"443\" cy=\"438\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"743\" cy=\"152\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"413\" cy=\"166\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"192\" cy=\"135\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"867\" cy=\"364\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"98\" cy=\"459\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"396\" cy=\"247\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"733\" cy=\"437\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"652\" cy=\"524\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"643\" cy=\"505\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"537\" cy=\"111\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"532\" cy=\"428\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"816\" cy=\"410\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"723\" cy=\"289\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"595\" cy=\"494\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"362\" cy=\"207\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"786\" cy=\"534\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"747\" cy=\"129\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"787\" cy=\"328\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"326\" cy=\"472\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"456\" cy=\"306\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"937\" cy=\"533\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"61\" cy=\"446\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"862\" cy=\"372\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"880\" cy=\"90\" r=\"55\" fill=\"#f9d7c5\"/><circle cx=\"90\" cy=\"540\" r=\"70\" fill=\"#f9d7c5\"/><rect x=\"60\" y=\"80\" width=\"470\" height=\"340\" rx=\"36\" fill=\"#141414\"/><g transform=\"translate(750,300) scale(1.3)\"><rect x=\"-55\" y=\"30\" width=\"110\" height=\"95\" rx=\"28\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"0\" cy=\"-25\" r=\"58\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"-22\" rx=\"42\" ry=\"36\" fill=\"#141414\"/><circle cx=\"-16\" cy=\"-28\" r=\"7\" fill=\"#f9d7c5\"/><circle cx=\"16\" cy=\"-28\" r=\"7\" fill=\"#f9d7c5\"/><path d=\"M-14 -6 Q0 6 14 -6\" fill=\"none\" stroke=\"#f9d7c5\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M-55 60 Q-95 40 -90 5 M55 60 Q95 40 90 5\" fill=\"none\" stroke=\"#141414\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"72\" r=\"14\" fill=\"#e88ca0\" stroke=\"#141414\" stroke-width=\"4\"/></g><circle cx=\"650\" cy=\"500\" r=\"36\" fill=\"#f2cc8f\" stroke=\"#141414\" stroke-width=\"4.5\"/><circle cx=\"650\" cy=\"500\" r=\"25\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><circle cx=\"750\" cy=\"530\" r=\"28\" fill=\"#f2cc8f\" stroke=\"#141414\" stroke-width=\"4.5\"/><circle cx=\"750\" cy=\"530\" r=\"17\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><circle cx=\"850\" cy=\"500\" r=\"36\" fill=\"#f2cc8f\" stroke=\"#141414\" stroke-width=\"4.5\"/><circle cx=\"850\" cy=\"500\" r=\"25\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"10\" y=\"618\" width=\"960\" height=\"142\" rx=\"40\" fill=\"#141414\"/><circle cx=\"120\" cy=\"690\" r=\"34\" fill=\"#f9d7c5\"/><circle cx=\"860\" cy=\"690\" r=\"34\" fill=\"#ccdccd\"/><path d=\"M210 690 H770\" stroke=\"#f9d7c5\" stroke-width=\"6\" stroke-dasharray=\"14 12\" stroke-linecap=\"round\"/></svg>",
+        "texts": [
+          {
+            "x": 295,
+            "y": 245,
+            "text": "-$256",
+            "role": "bold",
+            "size": 92,
+            "color": "peach"
+          },
+          {
+            "x": 295,
+            "y": 340,
+            "text": "平均亏损最高",
+            "role": "bold",
+            "size": 30,
+            "color": "peach"
+          },
+          {
+            "x": 750,
+            "y": 515,
+            "text": "会聊天≠会赚钱",
+            "role": "bold",
+            "size": 26,
+            "color": "ink"
+          }
+        ]
+      },
+      "icon": "coin"
+    },
+    {
+      "id": "03-ai-startup-5",
+      "title": "你敢交钱给AI吗",
+      "corner_svg": "assets/corner-svgs/art-035.svg",
+      "body": "真账户、真收款、真广告，但只是小样本。你敢把1000美元交给AI创业吗？",
+      "footer": "敢吗",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 780,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 780\" width=\"980\" height=\"780\"><rect x=\"10\" y=\"10\" width=\"960\" height=\"600\" rx=\"40\" fill=\"#ccdccd\"/><circle cx=\"581\" cy=\"405\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"68\" cy=\"274\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"438\" cy=\"413\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"474\" cy=\"353\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"136\" cy=\"563\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"138\" cy=\"320\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"665\" cy=\"41\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"810\" cy=\"576\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"860\" cy=\"102\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"301\" cy=\"101\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"210\" cy=\"357\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"430\" cy=\"361\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"250\" cy=\"503\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"223\" cy=\"174\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"775\" cy=\"441\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"474\" cy=\"281\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"740\" cy=\"154\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"727\" cy=\"116\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"327\" cy=\"464\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"635\" cy=\"329\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"850\" cy=\"218\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"839\" cy=\"390\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"926\" cy=\"132\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"798\" cy=\"525\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"926\" cy=\"512\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"174\" cy=\"494\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"183\" cy=\"279\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"343\" cy=\"358\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"346\" cy=\"569\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"638\" cy=\"577\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"456\" cy=\"272\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"906\" cy=\"356\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"781\" cy=\"402\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"664\" cy=\"506\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"113\" cy=\"90\" r=\"5\" fill=\"#f8f5ee\"/><circle cx=\"459\" cy=\"368\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"828\" cy=\"230\" r=\"8\" fill=\"#f8f5ee\"/><circle cx=\"465\" cy=\"390\" r=\"6\" fill=\"#f8f5ee\"/><circle cx=\"412\" cy=\"325\" r=\"3\" fill=\"#f8f5ee\"/><circle cx=\"771\" cy=\"306\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"585\" cy=\"99\" r=\"4\" fill=\"#f8f5ee\"/><circle cx=\"316\" cy=\"160\" r=\"7\" fill=\"#f8f5ee\"/><circle cx=\"880\" cy=\"90\" r=\"55\" fill=\"#f9d7c5\"/><circle cx=\"90\" cy=\"540\" r=\"70\" fill=\"#f9d7c5\"/><rect x=\"90\" y=\"110\" width=\"520\" height=\"408\" rx=\"30\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"138\" cy=\"160\" r=\"22\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"4\"/><path d=\"M127 160 l8 9 l16 -20\" fill=\"none\" stroke=\"#141414\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"138\" cy=\"252\" r=\"22\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"4\"/><path d=\"M127 252 l8 9 l16 -20\" fill=\"none\" stroke=\"#141414\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"138\" cy=\"344\" r=\"22\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"4\"/><path d=\"M127 344 l8 9 l16 -20\" fill=\"none\" stroke=\"#141414\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"138\" cy=\"436\" r=\"22\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"4\"/><path d=\"M127 436 l8 9 l16 -20\" fill=\"none\" stroke=\"#141414\" stroke-width=\"5\" stroke-linecap=\"round\"/><g transform=\"translate(800,330) scale(1.2)\"><path d=\"M-52 125 Q-45 45 0 40 Q45 45 52 125Z\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"0\" cy=\"-18\" r=\"52\" fill=\"#f2cc8f\" stroke=\"#141414\" stroke-width=\"5\"/><path d=\"M-52 -28 Q-40 -82 8 -78 Q55 -72 50 -20 Q28 -52 -8 -48 Q-38 -44 -52 -28Z\" fill=\"#3d405b\"/><circle cx=\"-17\" cy=\"-20\" r=\"5\" fill=\"#141414\"/><circle cx=\"17\" cy=\"-20\" r=\"5\" fill=\"#141414\"/><path d=\"M-13 2 Q0 12 13 2\" fill=\"none\" stroke=\"#141414\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"-32\" cy=\"-2\" r=\"9\" fill=\"#f9d7c5\"/><circle cx=\"32\" cy=\"-2\" r=\"9\" fill=\"#f9d7c5\"/><path d=\"M-48 75 Q-88 60 -82 18 M48 75 Q88 55 80 12\" fill=\"none\" stroke=\"#141414\" stroke-width=\"9\" stroke-linecap=\"round\"/></g><rect x=\"640\" y=\"75\" width=\"310\" height=\"95\" rx=\"24\" fill=\"#f9d7c5\" stroke=\"#141414\" stroke-width=\"4.5\"/><path d=\"M680 170 l-8 28 l42 -28Z\" fill=\"#f9d7c5\" stroke=\"#141414\" stroke-width=\"4\"/><circle cx=\"890\" cy=\"510\" r=\"34\" fill=\"#f2cc8f\" stroke=\"#141414\" stroke-width=\"4.5\"/><circle cx=\"890\" cy=\"510\" r=\"23\" fill=\"none\" stroke=\"#141414\" stroke-width=\"3\"/><rect x=\"10\" y=\"618\" width=\"960\" height=\"142\" rx=\"40\" fill=\"#141414\"/><circle cx=\"120\" cy=\"690\" r=\"34\" fill=\"#f9d7c5\"/><circle cx=\"860\" cy=\"690\" r=\"34\" fill=\"#ccdccd\"/><path d=\"M210 690 H770\" stroke=\"#f9d7c5\" stroke-width=\"6\" stroke-dasharray=\"14 12\" stroke-linecap=\"round\"/></svg>",
+        "texts": [
+          {
+            "x": 375,
+            "y": 168,
+            "text": "真银行账户",
+            "role": "bold",
+            "size": 27,
+            "color": "ink"
+          },
+          {
+            "x": 375,
+            "y": 260,
+            "text": "真收款",
+            "role": "bold",
+            "size": 27,
+            "color": "ink"
+          },
+          {
+            "x": 375,
+            "y": 352,
+            "text": "真广告",
+            "role": "bold",
+            "size": 27,
+            "color": "ink"
+          },
+          {
+            "x": 375,
+            "y": 444,
+            "text": "小样本别外推",
+            "role": "bold",
+            "size": 27,
+            "color": "ink"
+          },
+          {
+            "x": 795,
+            "y": 112,
+            "text": "你敢交1000美元吗？",
+            "role": "bold",
+            "size": 25,
+            "color": "ink"
+          }
+        ]
+      },
+      "icon": "target"
+    }
+  ]
+}
