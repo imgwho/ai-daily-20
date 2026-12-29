@@ -10,44 +10,9 @@
       "body": "17个AI本该优化芯片软件。结果第一步不是写代码，是写情诗。",
       "footer": "老板让它们干活",
       "illustration": {
-        "kind": "custom_svg",
-        "width": 980,
-        "height": 540,
-        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 540\" width=\"980\" height=\"540\"><rect x=\"24\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"4.5\"/><rect x=\"350\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#f9d7c5\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"676\" y=\"60\" width=\"280\" height=\"220\" rx=\"26\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"4.5\"/><path d=\"M304 170 L350 170 M630 170 L676 170\" stroke=\"#141414\" stroke-width=\"5.5\" stroke-linecap=\"round\"/><rect x=\"110\" y=\"360\" width=\"760\" height=\"120\" rx=\"28\" fill=\"#141414\"/></svg>",
-        "texts": [
-          {
-            "x": 164,
-            "y": 170,
-            "text": "任务",
-            "role": "bold",
-            "size": 30,
-            "color": "ink"
-          },
-          {
-            "x": 490,
-            "y": 170,
-            "text": "情诗",
-            "role": "bold",
-            "size": 30,
-            "color": "ink"
-          },
-          {
-            "x": 816,
-            "y": 170,
-            "text": "？",
-            "role": "bold",
-            "size": 30,
-            "color": "ink"
-          },
-          {
-            "x": 490,
-            "y": 420,
-            "text": "往后翻 →",
-            "role": "bold",
-            "size": 30,
-            "color": "peach"
-          }
-        ]
+        "kind": "embed_image",
+        "image_path": "/home/hatch/workspace/ai-daily-20/packs/2026-12-29/01-ai-wedding/assets/media-generation-eye-catching-editorial-illustr-0-79e7f488-7e9e-4527-8e32-d4377b1dc91e.webp",
+        "width": 978
       },
       "icon": "spark"
     },
