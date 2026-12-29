@@ -4,7 +4,7 @@
 
 ## 流程
 1. Muse 每天定时（北京时间约 08:30）精选 20 条，写入 `data/YYYY-MM-DD.json`，并更新 `data/latest.json`。
-2. 本地 AI 读取 `data/latest.json`（或网站页面），用 DBS skill 判断价值并打分排序。
+2. Muse 已用 dbskill 的 dbs-content-value 标准审核打分（dbs_score/verdict/audience/dbs_reason），20条均为审核后入选并按分排序。本地 AI 读取 `data/latest.json` 即可。
 3. 人工再筛一遍，确定最终发小红书的内容。
 
 ## 数据格式（每条）
