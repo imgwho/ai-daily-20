@@ -1,0 +1,116 @@
+{
+ "2026-12-29": [
+  {
+   "slug": "01-ai-wedding",
+   "title": "标题",
+   "images": [
+    "packs/2026-12-29/01-ai-wedding/images/01-01-ai-wedding-1.jpg",
+    "packs/2026-12-29/01-ai-wedding/images/02-01-ai-wedding-2.jpg",
+    "packs/2026-12-29/01-ai-wedding/images/03-01-ai-wedding-3.jpg",
+    "packs/2026-12-29/01-ai-wedding/images/04-01-ai-wedding-4.jpg",
+    "packs/2026-12-29/01-ai-wedding/images/05-01-ai-wedding-5.jpg"
+   ],
+   "copy": "packs/2026-12-29/01-ai-wedding/xiaohongshu.md"
+  },
+  {
+   "slug": "02-parrot",
+   "title": "标题",
+   "images": [
+    "packs/2026-12-29/02-parrot/images/01-02-parrot-1.jpg",
+    "packs/2026-12-29/02-parrot/images/02-02-parrot-2.jpg",
+    "packs/2026-12-29/02-parrot/images/03-02-parrot-3.jpg",
+    "packs/2026-12-29/02-parrot/images/04-02-parrot-4.jpg",
+    "packs/2026-12-29/02-parrot/images/05-02-parrot-5.jpg"
+   ],
+   "copy": "packs/2026-12-29/02-parrot/xiaohongshu.md"
+  },
+  {
+   "slug": "03-xiaohongshu-ai",
+   "title": "标题",
+   "images": [
+    "packs/2026-12-29/03-xiaohongshu-ai/images/01-03-xiaohongshu-ai-1.jpg",
+    "packs/2026-12-29/03-xiaohongshu-ai/images/02-03-xiaohongshu-ai-2.jpg",
+    "packs/2026-12-29/03-xiaohongshu-ai/images/03-03-xiaohongshu-ai-3.jpg",
+    "packs/2026-12-29/03-xiaohongshu-ai/images/04-03-xiaohongshu-ai-4.jpg",
+    "packs/2026-12-29/03-xiaohongshu-ai/images/05-03-xiaohongshu-ai-5.jpg"
+   ],
+   "copy": "packs/2026-12-29/03-xiaohongshu-ai/xiaohongshu.md"
+  }
+ ],
+ "2026-12-30": [
+  {
+   "slug": "01-emma",
+   "title": "标题候选",
+   "images": [
+    "packs/2026-12-30/01-emma/images/01-01-emma-1.jpg",
+    "packs/2026-12-30/01-emma/images/02-01-emma-2.jpg",
+    "packs/2026-12-30/01-emma/images/03-01-emma-3.jpg",
+    "packs/2026-12-30/01-emma/images/04-01-emma-4.jpg",
+    "packs/2026-12-30/01-emma/images/05-01-emma-5.jpg"
+   ],
+   "copy": "packs/2026-12-30/01-emma/xiaohongshu.md"
+  },
+  {
+   "slug": "02-somebodygpt",
+   "title": "标题候选",
+   "images": [
+    "packs/2026-12-30/02-somebodygpt/images/01-02-somebodygpt-1.jpg",
+    "packs/2026-12-30/02-somebodygpt/images/02-02-somebodygpt-2.jpg",
+    "packs/2026-12-30/02-somebodygpt/images/03-02-somebodygpt-3.jpg",
+    "packs/2026-12-30/02-somebodygpt/images/04-02-somebodygpt-4.jpg",
+    "packs/2026-12-30/02-somebodygpt/images/05-02-somebodygpt-5.jpg"
+   ],
+   "copy": "packs/2026-12-30/02-somebodygpt/xiaohongshu.md"
+  },
+  {
+   "slug": "03-ai-startup",
+   "title": "标题候选",
+   "images": [
+    "packs/2026-12-30/03-ai-startup/images/01-03-ai-startup-1.jpg",
+    "packs/2026-12-30/03-ai-startup/images/02-03-ai-startup-2.jpg",
+    "packs/2026-12-30/03-ai-startup/images/03-03-ai-startup-3.jpg",
+    "packs/2026-12-30/03-ai-startup/images/04-03-ai-startup-4.jpg",
+    "packs/2026-12-30/03-ai-startup/images/05-03-ai-startup-5.jpg"
+   ],
+   "copy": "packs/2026-12-30/03-ai-startup/xiaohongshu.md"
+  }
+ ],
+ "2026-12-31": [
+  {
+   "slug": "01-fake-celebrity",
+   "title": "标题候选",
+   "images": [
+    "packs/2026-12-31/01-fake-celebrity/images/01-01-fake-celebrity-1.jpg",
+    "packs/2026-12-31/01-fake-celebrity/images/02-01-fake-celebrity-2.jpg",
+    "packs/2026-12-31/01-fake-celebrity/images/03-01-fake-celebrity-3.jpg",
+    "packs/2026-12-31/01-fake-celebrity/images/04-01-fake-celebrity-4.jpg",
+    "packs/2026-12-31/01-fake-celebrity/images/05-01-fake-celebrity-5.jpg"
+   ],
+   "copy": "packs/2026-12-31/01-fake-celebrity/xiaohongshu.md"
+  },
+  {
+   "slug": "02-meta-boss",
+   "title": "标题候选",
+   "images": [
+    "packs/2026-12-31/02-meta-boss/images/01-02-meta-boss-1.jpg",
+    "packs/2026-12-31/02-meta-boss/images/02-02-meta-boss-2.jpg",
+    "packs/2026-12-31/02-meta-boss/images/03-02-meta-boss-3.jpg",
+    "packs/2026-12-31/02-meta-boss/images/04-02-meta-boss-4.jpg",
+    "packs/2026-12-31/02-meta-boss/images/05-02-meta-boss-5.jpg"
+   ],
+   "copy": "packs/2026-12-31/02-meta-boss/xiaohongshu.md"
+  },
+  {
+   "slug": "03-grok-copy",
+   "title": "标题候选",
+   "images": [
+    "packs/2026-12-31/03-grok-copy/images/01-03-grok-copy-1.jpg",
+    "packs/2026-12-31/03-grok-copy/images/02-03-grok-copy-2.jpg",
+    "packs/2026-12-31/03-grok-copy/images/03-03-grok-copy-3.jpg",
+    "packs/2026-12-31/03-grok-copy/images/04-03-grok-copy-4.jpg",
+    "packs/2026-12-31/03-grok-copy/images/05-03-grok-copy-5.jpg"
+   ],
+   "copy": "packs/2026-12-31/03-grok-copy/xiaohongshu.md"
+  }
+ ]
+}
