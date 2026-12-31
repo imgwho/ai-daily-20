@@ -1,0 +1,270 @@
+{
+  "series": "AI DAILY",
+  "signature": "zia",
+  "signature_svg": "zia-signature-smooth.svg",
+  "cards": [
+    {
+      "id": "02-meta-boss-1",
+      "title": "Meta AI掌门\n私下骂人类太蠢",
+      "corner_svg": "assets/corner-svgs/art-005.svg",
+      "body": "45分钟私人录音曝光，他道歉了，却没否认“AI终将取代打工人”。往后翻，看原话和反差。",
+      "footer": "AI DAILY",
+      "icon": "gavel",
+      "illustration": {
+        "kind": "embed_image",
+        "image_path": "/home/hatch/workspace/ai-daily-20/packs/2026-12-31/02-meta-boss/assets/media-generation-eye-catching-editorial-illustr-0-286196a7-16da-46c8-950e-f88fb23ee701.webp",
+        "width": 978,
+        "crop": [
+          0,
+          0.1,
+          1,
+          0.9
+        ]
+      },
+      "body_size": 44,
+      "title_size": 72
+    },
+    {
+      "id": "02-meta-boss-2",
+      "title": "“人类太蠢了”\n原话在这",
+      "corner_svg": "assets/corner-svgs/art-017.svg",
+      "body": "录音里他说AI肯定比人类更会做生意，还说AI公司将掏空社会经济、AI会取代工人，靠政府再分配。",
+      "footer": "45分钟录音",
+      "icon": "spark",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 620,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#16233f\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"80\" y=\"70\" width=\"820\" height=\"300\" rx=\"36\" fill=\"#ffffff\" stroke=\"#c9a227\" stroke-width=\"7\"/><polygon points=\"300,370 360,370 320,455\" fill=\"#ffffff\" stroke=\"#c9a227\" stroke-width=\"6\"/><rect x=\"130\" y=\"467\" width=\"13\" height=\"66\" rx=\"6\" fill=\"#c9a227\"/><rect x=\"156\" y=\"478\" width=\"13\" height=\"44\" rx=\"6\" fill=\"#c9a227\"/><rect x=\"182\" y=\"463\" width=\"13\" height=\"75\" rx=\"6\" fill=\"#c9a227\"/><rect x=\"208\" y=\"485\" width=\"13\" height=\"31\" rx=\"6\" fill=\"#c9a227\"/><rect x=\"234\" y=\"483\" width=\"13\" height=\"34\" rx=\"6\" fill=\"#c9a227\"/><rect x=\"260\" y=\"454\" width=\"13\" height=\"93\" rx=\"6\" fill=\"#c9a227\"/><rect x=\"286\" y=\"482\" width=\"13\" height=\"37\" rx=\"6\" fill=\"#c9a227\"/><rect x=\"312\" y=\"465\" width=\"13\" height=\"71\" rx=\"6\" fill=\"#c9a227\"/><rect x=\"338\" y=\"484\" width=\"13\" height=\"32\" rx=\"6\" fill=\"#c9a227\"/><rect x=\"364\" y=\"456\" width=\"13\" height=\"89\" rx=\"6\" fill=\"#c9a227\"/><rect x=\"390\" y=\"474\" width=\"13\" height=\"52\" rx=\"6\" fill=\"#c9a227\"/><rect x=\"416\" y=\"486\" width=\"13\" height=\"29\" rx=\"6\" fill=\"#c9a227\"/><rect x=\"442\" y=\"482\" width=\"13\" height=\"36\" rx=\"6\" fill=\"#c9a227\"/><rect x=\"468\" y=\"460\" width=\"13\" height=\"80\" rx=\"6\" fill=\"#c9a227\"/><rect x=\"494\" y=\"461\" width=\"13\" height=\"78\" rx=\"6\" fill=\"#c9a227\"/><rect x=\"520\" y=\"484\" width=\"13\" height=\"33\" rx=\"6\" fill=\"#c9a227\"/><rect x=\"546\" y=\"473\" width=\"13\" height=\"55\" rx=\"6\" fill=\"#c9a227\"/><rect x=\"572\" y=\"482\" width=\"13\" height=\"36\" rx=\"6\" fill=\"#c9a227\"/><rect x=\"598\" y=\"453\" width=\"13\" height=\"95\" rx=\"6\" fill=\"#c9a227\"/><rect x=\"624\" y=\"461\" width=\"13\" height=\"79\" rx=\"6\" fill=\"#c9a227\"/><rect x=\"650\" y=\"484\" width=\"13\" height=\"32\" rx=\"6\" fill=\"#c9a227\"/><rect x=\"676\" y=\"480\" width=\"13\" height=\"40\" rx=\"6\" fill=\"#c9a227\"/><rect x=\"702\" y=\"474\" width=\"13\" height=\"53\" rx=\"6\" fill=\"#c9a227\"/><rect x=\"728\" y=\"484\" width=\"13\" height=\"32\" rx=\"6\" fill=\"#c9a227\"/><rect x=\"754\" y=\"463\" width=\"13\" height=\"75\" rx=\"6\" fill=\"#c9a227\"/><rect x=\"780\" y=\"485\" width=\"13\" height=\"31\" rx=\"6\" fill=\"#c9a227\"/><rect x=\"806\" y=\"474\" width=\"13\" height=\"53\" rx=\"6\" fill=\"#c9a227\"/><rect x=\"832\" y=\"485\" width=\"13\" height=\"30\" rx=\"6\" fill=\"#c9a227\"/></svg>",
+        "texts": [
+          {
+            "x": 490,
+            "y": 175,
+            "text": "“人类太蠢了”",
+            "size": 58,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 490,
+            "y": 265,
+            "text": "AI肯定比人类更会做生意",
+            "size": 40,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 490,
+            "y": 565,
+            "text": "私人活动录音 · 今夏",
+            "size": 34,
+            "role": "regular",
+            "color": "#ffffff",
+            "anchor": "mm",
+            "align": "center"
+          }
+        ]
+      },
+      "body_size": 44,
+      "title_size": 72
+    },
+    {
+      "id": "02-meta-boss-3",
+      "title": "道歉了\n但没否认取代论",
+      "corner_svg": "assets/corner-svgs/art-024.svg",
+      "body": "12月29日他发帖道歉，称用词完全愚蠢且错误，是探讨挑衅性场景且被断章取义。关键是：取代打工人那句，他没有否认。",
+      "footer": "时间线",
+      "icon": "calendar",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 620,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#16233f\" stroke=\"#141414\" stroke-width=\"5\"/><line x1=\"110\" y1=\"330\" x2=\"870\" y2=\"330\" stroke=\"#c9a227\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"180\" cy=\"330\" r=\"42\" fill=\"#c9a227\" stroke=\"#ffffff\" stroke-width=\"6\"/><circle cx=\"490\" cy=\"330\" r=\"42\" fill=\"#c9a227\" stroke=\"#ffffff\" stroke-width=\"6\"/><circle cx=\"800\" cy=\"330\" r=\"42\" fill=\"#c9a227\" stroke=\"#ffffff\" stroke-width=\"6\"/><rect x=\"60\" y=\"90\" width=\"260\" height=\"150\" rx=\"22\" fill=\"#ffffff\"/><rect x=\"360\" y=\"420\" width=\"260\" height=\"150\" rx=\"22\" fill=\"#ffffff\"/><rect x=\"670\" y=\"90\" width=\"260\" height=\"150\" rx=\"22\" fill=\"#e63946\"/></svg>",
+        "texts": [
+          {
+            "x": 190,
+            "y": 150,
+            "text": "今夏",
+            "size": 38,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 190,
+            "y": 205,
+            "text": "私人活动放话",
+            "size": 34,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 490,
+            "y": 480,
+            "text": "12月29日",
+            "size": 38,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 490,
+            "y": 535,
+            "text": "发帖道歉",
+            "size": 34,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 800,
+            "y": 150,
+            "text": "没否认",
+            "size": 40,
+            "role": "bold",
+            "color": "#ffffff",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 800,
+            "y": 210,
+            "text": "取代论",
+            "size": 36,
+            "role": "bold",
+            "color": "#ffffff",
+            "anchor": "mm",
+            "align": "center"
+          }
+        ]
+      },
+      "body_size": 44,
+      "title_size": 72
+    },
+    {
+      "id": "02-meta-boss-4",
+      "title": "公开赋能\n私下取代",
+      "corner_svg": "assets/corner-svgs/art-011.svg",
+      "body": "扎克伯格公开讲AI赋能所有人，AI掌门私下却说取代工人靠再分配。哪句才是大厂的真心话？",
+      "footer": "哪句是真心",
+      "icon": "vs",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 620,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#16233f\" stroke=\"#141414\" stroke-width=\"5\"/><polygon points=\"40,40 560,40 420,580 40,580\" fill=\"#f8f5ee\"/><polygon points=\"560,40 940,40 940,580 420,580\" fill=\"#0d1526\"/><circle cx=\"490\" cy=\"310\" r=\"62\" fill=\"#c9a227\" stroke=\"#141414\" stroke-width=\"6\"/><g transform=\"translate(250,300) scale(1.05)\"><rect x=\"-58\" y=\"-10\" width=\"116\" height=\"105\" rx=\"26\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"6\"/><circle cx=\"0\" cy=\"-62\" r=\"52\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"6\"/><circle cx=\"-18\" cy=\"-70\" r=\"8\" fill=\"#141414\"/><circle cx=\"18\" cy=\"-70\" r=\"8\" fill=\"#141414\"/><path d=\"M-18 -38 Q0 -26 18 -38\" fill=\"none\" stroke=\"#141414\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"0\" y1=\"-114\" x2=\"0\" y2=\"-140\" stroke=\"#141414\" stroke-width=\"6\"/><circle cx=\"0\" cy=\"-148\" r=\"10\" fill=\"#e63946\" stroke=\"#141414\" stroke-width=\"4\"/></g><g transform=\"translate(740,300) scale(1.05)\"><rect x=\"-58\" y=\"-10\" width=\"116\" height=\"105\" rx=\"26\" fill=\"#2b3a5c\" stroke=\"#141414\" stroke-width=\"6\"/><circle cx=\"0\" cy=\"-62\" r=\"52\" fill=\"#2b3a5c\" stroke=\"#141414\" stroke-width=\"6\"/><circle cx=\"-18\" cy=\"-70\" r=\"8\" fill=\"#141414\"/><circle cx=\"18\" cy=\"-70\" r=\"8\" fill=\"#141414\"/><path d=\"M-18 -38 Q0 -26 18 -38\" fill=\"none\" stroke=\"#141414\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"0\" y1=\"-114\" x2=\"0\" y2=\"-140\" stroke=\"#141414\" stroke-width=\"6\"/><circle cx=\"0\" cy=\"-148\" r=\"10\" fill=\"#e63946\" stroke=\"#141414\" stroke-width=\"4\"/></g></svg>",
+        "texts": [
+          {
+            "x": 250,
+            "y": 120,
+            "text": "公开说",
+            "size": 40,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 740,
+            "y": 120,
+            "text": "私下说",
+            "size": 40,
+            "role": "bold",
+            "color": "#ffffff",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 250,
+            "y": 510,
+            "text": "赋能所有人",
+            "size": 38,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 740,
+            "y": 510,
+            "text": "取代打工人",
+            "size": 38,
+            "role": "bold",
+            "color": "#ffffff",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 490,
+            "y": 312,
+            "text": "VS",
+            "size": 44,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          }
+        ]
+      },
+      "body_size": 44,
+      "title_size": 72
+    },
+    {
+      "id": "02-meta-boss-5",
+      "title": "他说实话\n还是太傲慢",
+      "corner_svg": "assets/corner-svgs/art-036.svg",
+      "body": "29岁掌门一句话戳中所有人的失业焦虑。你站哪边：他说的是大实话、纯属傲慢，还是你的工作根本替代不了？评论区投票。",
+      "footer": "评论区投票",
+      "icon": "people",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 620,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#16233f\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"90\" y=\"400\" width=\"800\" height=\"60\" rx=\"14\" fill=\"#c9a227\"/><rect x=\"150\" y=\"460\" width=\"180\" height=\"110\" fill=\"#ffffff\"/><rect x=\"400\" y=\"460\" width=\"180\" height=\"110\" fill=\"#e63946\"/><rect x=\"650\" y=\"460\" width=\"180\" height=\"110\" fill=\"#f9d7c5\"/><g transform=\"translate(490,250) scale(1.25)\"><rect x=\"-58\" y=\"-10\" width=\"116\" height=\"105\" rx=\"26\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"6\"/><circle cx=\"0\" cy=\"-62\" r=\"52\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"6\"/><circle cx=\"-18\" cy=\"-70\" r=\"8\" fill=\"#141414\"/><circle cx=\"18\" cy=\"-70\" r=\"8\" fill=\"#141414\"/><path d=\"M-18 -38 Q0 -26 18 -38\" fill=\"none\" stroke=\"#141414\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"0\" y1=\"-114\" x2=\"0\" y2=\"-140\" stroke=\"#141414\" stroke-width=\"6\"/><circle cx=\"0\" cy=\"-148\" r=\"10\" fill=\"#e63946\" stroke=\"#141414\" stroke-width=\"4\"/></g></svg>",
+        "texts": [
+          {
+            "x": 240,
+            "y": 518,
+            "text": "大实话",
+            "size": 38,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 490,
+            "y": 518,
+            "text": "太傲慢",
+            "size": 38,
+            "role": "bold",
+            "color": "#ffffff",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 740,
+            "y": 518,
+            "text": "替代不了我",
+            "size": 34,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          }
+        ]
+      },
+      "body_size": 44,
+      "title_size": 72
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "series": "AI DAILY",
+  "signature": "zia",
+  "signature_svg": "zia-signature-smooth.svg",
+  "cards": [
+    {
+      "id": "03-grok-copy-1",
+      "title": "Grok偷师Claude\n一年多被抓包",
+      "corner_svg": "assets/corner-svgs/art-002.svg",
+      "body": "用别家AI的答案训练自家AI，数百人项目被叫停。往后翻：怎么抄的、怎么被抓的。",
+      "footer": "AI DAILY",
+      "icon": "chip",
+      "illustration": {
+        "kind": "embed_image",
+        "image_path": "/home/hatch/workspace/ai-daily-20/packs/2026-12-31/03-grok-copy/assets/media-generation-eye-catching-editorial-illustr-0-c7137317-d504-4f35-b2c1-2c3edd01f41b.webp",
+        "width": 978,
+        "crop": [
+          0,
+          0.1,
+          1,
+          0.9
+        ]
+      },
+      "body_size": 44,
+      "title_size": 72
+    },
+    {
+      "id": "03-grok-copy-2",
+      "title": "考场上\n它在抄同桌答案",
+      "corner_svg": "assets/corner-svgs/art-019.svg",
+      "body": "所谓蒸馏，就是用一家AI的答案去训练另一家。报道称SpaceX工程师长期拿Claude的输出喂给Grok，而多数公司条款禁止这么做。",
+      "footer": "什么是蒸馏",
+      "icon": "doc",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 620,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#d9efe8\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"110\" y=\"110\" width=\"210\" height=\"150\" rx=\"18\" fill=\"#ffffff\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"145\" y=\"140\" width=\"140\" height=\"90\" rx=\"8\" fill=\"#e8f4f1\" stroke=\"#9a958d\" stroke-width=\"3\"/><rect x=\"390\" y=\"110\" width=\"210\" height=\"150\" rx=\"18\" fill=\"#ffffff\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"425\" y=\"140\" width=\"140\" height=\"90\" rx=\"8\" fill=\"#e8f4f1\" stroke=\"#9a958d\" stroke-width=\"3\"/><rect x=\"670\" y=\"110\" width=\"210\" height=\"150\" rx=\"18\" fill=\"#ffffff\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"705\" y=\"140\" width=\"140\" height=\"90\" rx=\"8\" fill=\"#e8f4f1\" stroke=\"#9a958d\" stroke-width=\"3\"/><rect x=\"110\" y=\"360\" width=\"210\" height=\"150\" rx=\"18\" fill=\"#ffffff\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"145\" y=\"390\" width=\"140\" height=\"90\" rx=\"8\" fill=\"#e8f4f1\" stroke=\"#9a958d\" stroke-width=\"3\"/><rect x=\"390\" y=\"360\" width=\"210\" height=\"150\" rx=\"18\" fill=\"#ffffff\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"425\" y=\"390\" width=\"140\" height=\"90\" rx=\"8\" fill=\"#e8f4f1\" stroke=\"#9a958d\" stroke-width=\"3\"/><rect x=\"670\" y=\"360\" width=\"210\" height=\"150\" rx=\"18\" fill=\"#ffffff\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"705\" y=\"390\" width=\"140\" height=\"90\" rx=\"8\" fill=\"#e8f4f1\" stroke=\"#9a958d\" stroke-width=\"3\"/><path d=\"M600 430 Q700 350 790 300\" fill=\"none\" stroke=\"#e63946\" stroke-width=\"9\" stroke-dasharray=\"16 12\" stroke-linecap=\"round\"/><circle cx=\"800\" cy=\"290\" r=\"34\" fill=\"none\" stroke=\"#e63946\" stroke-width=\"8\"/></svg>",
+        "texts": [
+          {
+            "x": 215,
+            "y": 185,
+            "text": "Grok",
+            "size": 42,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 495,
+            "y": 185,
+            "text": "同学",
+            "size": 36,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 775,
+            "y": 185,
+            "text": "Claude",
+            "size": 40,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 215,
+            "y": 435,
+            "text": "同学",
+            "size": 36,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 495,
+            "y": 435,
+            "text": "Grok",
+            "size": 42,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 775,
+            "y": 435,
+            "text": "同学",
+            "size": 36,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          }
+        ]
+      },
+      "body_size": 44,
+      "title_size": 72
+    },
+    {
+      "id": "03-grok-copy-3",
+      "title": "抄了一年多\n还换小号继续",
+      "corner_svg": "assets/corner-svgs/art-027.svg",
+      "body": "1月首次被封后，还有人改用个人账号和第三方服务绕过。提问、拿答案、喂给Grok，循环了一年多，直到高层投诉。",
+      "footer": "循环一年多",
+      "icon": "loop",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 620,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#d9efe8\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"70\" y=\"220\" width=\"230\" height=\"180\" rx=\"26\" fill=\"#ffffff\" stroke=\"#141414\" stroke-width=\"6\"/><rect x=\"375\" y=\"220\" width=\"230\" height=\"180\" rx=\"26\" fill=\"#0f766e\"/><rect x=\"680\" y=\"220\" width=\"230\" height=\"180\" rx=\"26\" fill=\"#ffffff\" stroke=\"#141414\" stroke-width=\"6\"/><path d=\"M305 310 L365 310\" stroke=\"#141414\" stroke-width=\"10\"/><polygon points=\"365,290 395,310 365,330\" fill=\"#141414\"/><path d=\"M610 310 L670 310\" stroke=\"#141414\" stroke-width=\"10\"/><polygon points=\"670,290 700,310 670,330\" fill=\"#141414\"/><path d=\"M795 400 Q490 580 185 400\" fill=\"none\" stroke=\"#e63946\" stroke-width=\"9\" stroke-dasharray=\"16 12\"/></svg>",
+        "texts": [
+          {
+            "x": 185,
+            "y": 310,
+            "text": "问Claude",
+            "size": 40,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 490,
+            "y": 310,
+            "text": "拿答案",
+            "size": 42,
+            "role": "bold",
+            "color": "#ffffff",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 795,
+            "y": 310,
+            "text": "喂Grok",
+            "size": 40,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 490,
+            "y": 120,
+            "text": "被封了就换小号",
+            "size": 44,
+            "role": "bold",
+            "color": "#e63946",
+            "anchor": "mm",
+            "align": "center"
+          }
+        ]
+      },
+      "body_size": 44,
+      "title_size": 72
+    },
+    {
+      "id": "03-grok-copy-4",
+      "title": "被投诉后\n访问立即禁用",
+      "corner_svg": "assets/corner-svgs/art-041.svg",
+      "body": "Anthropic高层投诉后，SpaceX与特斯拉员工被通知访问立即禁用，涉及数百名工人的Grok训练项目被关停。消息当天SpaceX股价跌超3%。",
+      "footer": "项目叫停",
+      "icon": "shield",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 620,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#d9efe8\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"260\" y=\"35\" width=\"460\" height=\"550\" rx=\"42\" fill=\"#102a28\"/><rect x=\"300\" y=\"90\" width=\"300\" height=\"105\" rx=\"24\" fill=\"#ffffff\"/><rect x=\"380\" y=\"230\" width=\"300\" height=\"105\" rx=\"24\" fill=\"#99e5d6\"/><rect x=\"300\" y=\"370\" width=\"380\" height=\"125\" rx=\"24\" fill=\"#e63946\"/></svg>",
+        "texts": [
+          {
+            "x": 450,
+            "y": 145,
+            "text": "别再抄了",
+            "size": 40,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 530,
+            "y": 285,
+            "text": "就抄一点点",
+            "size": 38,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 490,
+            "y": 420,
+            "text": "访问立即禁用",
+            "size": 42,
+            "role": "bold",
+            "color": "#ffffff",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 490,
+            "y": 475,
+            "text": "数百人项目关停",
+            "size": 34,
+            "role": "bold",
+            "color": "#ffffff",
+            "anchor": "mm",
+            "align": "center"
+          }
+        ]
+      },
+      "body_size": 44,
+      "title_size": 72
+    },
+    {
+      "id": "03-grok-copy-5",
+      "title": "蒸馏算学习\n还是算偷",
+      "corner_svg": "assets/corner-svgs/art-048.svg",
+      "body": "马斯克反驳称是他主动切断。学生抄同桌叫作弊，AI抄AI叫蒸馏。你站哪边：正常学习、就是偷，还是大厂都这么干？",
+      "footer": "你站哪边",
+      "icon": "scale",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 620,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#d9efe8\" stroke=\"#141414\" stroke-width=\"5\"/><line x1=\"490\" y1=\"110\" x2=\"490\" y2=\"470\" stroke=\"#141414\" stroke-width=\"12\"/><line x1=\"190\" y1=\"170\" x2=\"790\" y2=\"170\" stroke=\"#141414\" stroke-width=\"10\"/><path d=\"M190 170 L110 300 L270 300 Z\" fill=\"#0f766e\"/><path d=\"M790 170 L710 300 L870 300 Z\" fill=\"#e63946\"/><rect x=\"350\" y=\"470\" width=\"280\" height=\"55\" rx=\"14\" fill=\"#141414\"/><circle cx=\"490\" cy=\"110\" r=\"30\" fill=\"#f9d7c5\" stroke=\"#141414\" stroke-width=\"6\"/></svg>",
+        "texts": [
+          {
+            "x": 190,
+            "y": 360,
+            "text": "正常学习",
+            "size": 40,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 790,
+            "y": 360,
+            "text": "就是偷",
+            "size": 42,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 490,
+            "y": 560,
+            "text": "评论区站队",
+            "size": 36,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          }
+        ]
+      },
+      "body_size": 44,
+      "title_size": 72
+    }
+  ]
+}

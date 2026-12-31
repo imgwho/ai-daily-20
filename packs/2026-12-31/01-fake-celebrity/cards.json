@@ -1,0 +1,270 @@
+{
+  "series": "AI DAILY",
+  "signature": "zia",
+  "signature_svg": "zia-signature-smooth.svg",
+  "cards": [
+    {
+      "id": "01-fake-celebrity-1",
+      "title": "11万篇AI假名人\n被小红书处置",
+      "corner_svg": "assets/corner-svgs/art-003.svg",
+      "body": "借姜昆、王刚的脸带货引流，全被封了。往后翻：数字、案例和辨假三招都在里面。",
+      "footer": "AI DAILY",
+      "icon": "shield",
+      "illustration": {
+        "kind": "embed_image",
+        "image_path": "/home/hatch/workspace/ai-daily-20/packs/2026-12-31/01-fake-celebrity/assets/media-generation-eye-catching-editorial-illustr-0-5eea4520-7bfe-4b4e-a994-18da54a08f68.webp",
+        "width": 978,
+        "crop": [
+          0,
+          0.1,
+          1,
+          0.9
+        ]
+      },
+      "body_size": 44,
+      "title_size": 72
+    },
+    {
+      "id": "01-fake-celebrity-2",
+      "title": "你刷到的名人\n可能是AI假脸",
+      "corner_svg": "assets/corner-svgs/art-014.svg",
+      "body": "信息流里笑得一模一样的名人脸，背后可能是黑灰产在借脸卖货、引流听书。先别下单，先看是不是真人账号。",
+      "footer": "假脸带货",
+      "icon": "people",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 620,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#fdecec\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"300\" y=\"35\" width=\"380\" height=\"550\" rx=\"42\" fill=\"#fff7f0\" stroke=\"#141414\" stroke-width=\"7\"/><rect x=\"445\" y=\"58\" width=\"90\" height=\"16\" rx=\"8\" fill=\"#141414\"/><rect x=\"335\" y=\"92\" width=\"310\" height=\"118\" rx=\"20\" fill=\"#ffe3e3\" stroke=\"#141414\" stroke-width=\"4\"/><circle cx=\"405\" cy=\"150\" r=\"36\" fill=\"#f9d7c5\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"393\" cy=\"142\" r=\"6\" fill=\"#141414\"/><circle cx=\"417\" cy=\"142\" r=\"6\" fill=\"#141414\"/><path d=\"M383 174 Q405 190 427 174\" fill=\"none\" stroke=\"#141414\" stroke-width=\"5\" stroke-linecap=\"round\"/><rect x=\"465\" y=\"118\" width=\"140\" height=\"20\" rx=\"10\" fill=\"#c9c9c9\"/><rect x=\"465\" y=\"152\" width=\"105\" height=\"20\" rx=\"10\" fill=\"#e63946\"/><circle cx=\"610\" cy=\"112\" r=\"30\" fill=\"none\" stroke=\"#e63946\" stroke-width=\"7\"/><line x1=\"590\" y1=\"132\" x2=\"630\" y2=\"92\" stroke=\"#e63946\" stroke-width=\"7\"/><rect x=\"335\" y=\"242\" width=\"310\" height=\"118\" rx=\"20\" fill=\"#ffe3e3\" stroke=\"#141414\" stroke-width=\"4\"/><circle cx=\"405\" cy=\"300\" r=\"36\" fill=\"#f9d7c5\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"393\" cy=\"292\" r=\"6\" fill=\"#141414\"/><circle cx=\"417\" cy=\"292\" r=\"6\" fill=\"#141414\"/><path d=\"M383 324 Q405 340 427 324\" fill=\"none\" stroke=\"#141414\" stroke-width=\"5\" stroke-linecap=\"round\"/><rect x=\"465\" y=\"268\" width=\"140\" height=\"20\" rx=\"10\" fill=\"#c9c9c9\"/><rect x=\"465\" y=\"302\" width=\"105\" height=\"20\" rx=\"10\" fill=\"#e63946\"/><circle cx=\"610\" cy=\"262\" r=\"30\" fill=\"none\" stroke=\"#e63946\" stroke-width=\"7\"/><line x1=\"590\" y1=\"282\" x2=\"630\" y2=\"242\" stroke=\"#e63946\" stroke-width=\"7\"/><rect x=\"335\" y=\"392\" width=\"310\" height=\"118\" rx=\"20\" fill=\"#ffe3e3\" stroke=\"#141414\" stroke-width=\"4\"/><circle cx=\"405\" cy=\"450\" r=\"36\" fill=\"#f9d7c5\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"393\" cy=\"442\" r=\"6\" fill=\"#141414\"/><circle cx=\"417\" cy=\"442\" r=\"6\" fill=\"#141414\"/><path d=\"M383 474 Q405 490 427 474\" fill=\"none\" stroke=\"#141414\" stroke-width=\"5\" stroke-linecap=\"round\"/><rect x=\"465\" y=\"418\" width=\"140\" height=\"20\" rx=\"10\" fill=\"#c9c9c9\"/><rect x=\"465\" y=\"452\" width=\"105\" height=\"20\" rx=\"10\" fill=\"#e63946\"/><circle cx=\"610\" cy=\"412\" r=\"30\" fill=\"none\" stroke=\"#e63946\" stroke-width=\"7\"/><line x1=\"590\" y1=\"432\" x2=\"630\" y2=\"392\" stroke=\"#e63946\" stroke-width=\"7\"/><circle cx=\"150\" cy=\"150\" r=\"58\" fill=\"#e63946\"/><circle cx=\"830\" cy=\"470\" r=\"58\" fill=\"#141414\"/></svg>",
+        "texts": [
+          {
+            "x": 150,
+            "y": 150,
+            "text": "假",
+            "size": 52,
+            "role": "bold",
+            "color": "#ffffff",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 830,
+            "y": 470,
+            "text": "封",
+            "size": 52,
+            "role": "bold",
+            "color": "#ffffff",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 150,
+            "y": 300,
+            "text": "借脸\n带货",
+            "size": 38,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 830,
+            "y": 250,
+            "text": "引流\n听书",
+            "size": 38,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          }
+        ]
+      },
+      "body_size": 44,
+      "title_size": 72
+    },
+    {
+      "id": "01-fake-celebrity-3",
+      "title": "11万篇\n不是小打小闹",
+      "corner_svg": "assets/corner-svgs/art-021.svg",
+      "body": "11月1日至今处置11万余篇，仿冒名人类占7.79万余篇。禁言4千余个账号，封禁黑灰产账号1万余个。",
+      "footer": "数字说话",
+      "icon": "bars",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 620,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#fff7f0\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"90\" y=\"120\" width=\"760\" height=\"82\" rx=\"18\" fill=\"#e63946\"/><rect x=\"90\" y=\"270\" width=\"540\" height=\"82\" rx=\"18\" fill=\"#f4845f\"/><rect x=\"90\" y=\"420\" width=\"700\" height=\"82\" rx=\"18\" fill=\"#141414\"/></svg>",
+        "texts": [
+          {
+            "x": 470,
+            "y": 162,
+            "text": "处置 11万+ 篇",
+            "size": 44,
+            "role": "bold",
+            "color": "#ffffff",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 360,
+            "y": 312,
+            "text": "仿冒名人 7.79万+ 篇",
+            "size": 40,
+            "role": "bold",
+            "color": "#ffffff",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 470,
+            "y": 462,
+            "text": "封禁黑灰产 1万+ 账号",
+            "size": 40,
+            "role": "bold",
+            "color": "#ffffff",
+            "anchor": "mm",
+            "align": "center"
+          }
+        ]
+      },
+      "body_size": 44,
+      "title_size": 72
+    },
+    {
+      "id": "01-fake-celebrity-4",
+      "title": "姜昆王刚的脸\n都被借走了",
+      "corner_svg": "assets/corner-svgs/art-008.svg",
+      "body": "一边是AI仿冒姜昆虚构病重住院推销医学图书，一边是仿冒王刚用“晚节不保”引流网文听书。两个账号都已被封禁。",
+      "footer": "两个案例",
+      "icon": "doc",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 620,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#fdecec\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"55\" y=\"45\" width=\"870\" height=\"530\" rx=\"10\" fill=\"#fdfbf5\" stroke=\"#141414\" stroke-width=\"6\"/><line x1=\"490\" y1=\"70\" x2=\"490\" y2=\"550\" stroke=\"#141414\" stroke-width=\"4\"/><rect x=\"55\" y=\"45\" width=\"870\" height=\"70\" fill=\"#141414\"/><circle cx=\"270\" cy=\"250\" r=\"62\" fill=\"#f9d7c5\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"250\" cy=\"242\" r=\"6\" fill=\"#141414\"/><circle cx=\"290\" cy=\"242\" r=\"6\" fill=\"#141414\"/><path d=\"M248 274 Q270 290 292 274\" fill=\"none\" stroke=\"#141414\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"710\" cy=\"250\" r=\"62\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"690\" cy=\"242\" r=\"6\" fill=\"#141414\"/><circle cx=\"730\" cy=\"242\" r=\"6\" fill=\"#141414\"/><path d=\"M688 274 Q710 290 732 274\" fill=\"none\" stroke=\"#141414\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+        "texts": [
+          {
+            "x": 490,
+            "y": 82,
+            "text": "假 名 人 日 报",
+            "size": 40,
+            "role": "bold",
+            "color": "#ffffff",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 270,
+            "y": 365,
+            "text": "虚构病重住院\n推销医学图书",
+            "size": 36,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 710,
+            "y": 365,
+            "text": "“晚节不保”\n引流网文听书",
+            "size": 36,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 270,
+            "y": 490,
+            "text": "已封禁",
+            "size": 36,
+            "role": "bold",
+            "color": "#e63946",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 710,
+            "y": 490,
+            "text": "已封禁",
+            "size": 36,
+            "role": "bold",
+            "color": "#e63946",
+            "anchor": "mm",
+            "align": "center"
+          }
+        ]
+      },
+      "body_size": 44,
+      "title_size": 72
+    },
+    {
+      "id": "01-fake-celebrity-5",
+      "title": "转给爸妈\n辨假就三招",
+      "corner_svg": "assets/corner-svgs/art-030.svg",
+      "body": "看账号是不是本人认证、看嘴型手指对不对、凡是名人喊你买药买书先停一停。你刷到过AI假名人吗？评论区报个到。",
+      "footer": "你刷到过吗",
+      "icon": "check",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 620,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#fdecec\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"70\" y=\"55\" width=\"520\" height=\"510\" rx=\"26\" fill=\"#ffffff\" stroke=\"#141414\" stroke-width=\"6\"/><circle cx=\"145\" cy=\"165\" r=\"34\" fill=\"#e63946\"/><path d=\"M128 165 l14 14 l26 -30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"145\" cy=\"295\" r=\"34\" fill=\"#e63946\"/><path d=\"M128 295 l14 14 l26 -30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"145\" cy=\"425\" r=\"34\" fill=\"#e63946\"/><path d=\"M128 425 l14 14 l26 -30\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"8\" stroke-linecap=\"round\"/><rect x=\"650\" y=\"130\" width=\"260\" height=\"150\" rx=\"24\" fill=\"#141414\"/><rect x=\"650\" y=\"320\" width=\"260\" height=\"150\" rx=\"24\" fill=\"#f9d7c5\" stroke=\"#141414\" stroke-width=\"5\"/></svg>",
+        "texts": [
+          {
+            "x": 390,
+            "y": 165,
+            "text": "查认证账号",
+            "size": 40,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 390,
+            "y": 295,
+            "text": "看嘴型手指",
+            "size": 40,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 390,
+            "y": 425,
+            "text": "买药买书先停",
+            "size": 40,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 780,
+            "y": 205,
+            "text": "刷到过",
+            "size": 42,
+            "role": "bold",
+            "color": "#ffffff",
+            "anchor": "mm",
+            "align": "center"
+          },
+          {
+            "x": 780,
+            "y": 395,
+            "text": "没刷到",
+            "size": 42,
+            "role": "bold",
+            "color": "ink",
+            "anchor": "mm",
+            "align": "center"
+          }
+        ]
+      },
+      "body_size": 44,
+      "title_size": 72
+    }
+  ]
+}

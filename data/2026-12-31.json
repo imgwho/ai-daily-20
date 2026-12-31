@@ -1,0 +1,423 @@
+{
+  "date": "2026-12-31",
+  "items": [
+    {
+      "title": "小红书处置11万篇AI假名人笔记，借姜昆王刚脸带货被封",
+      "summary": "AI仿冒名人带货被平台大批封禁，11万篇笔记被处置。",
+      "detail": "12月30日小红书披露，2026年11月1日至今专项处置AI仿冒名人及虚假人设违规笔记11万余篇，其中仿冒名人类7.79万余篇，禁言账号4千余个、封禁黑灰产账号1万余个。案例包括AI仿冒姜昆虚构病重住院推销医学图书、仿冒王刚以“晚节不保”引流听书。就在小红书站内发生，观众很容易对号入座。",
+      "xiaohongshu_angle": "标题方向：你刷到的名人带货，可能是AI假脸；教爸妈三招辨假",
+      "risk_note": "数字以小红书12月30日披露为准；姜昆、王刚案例勿扩大成名人本人参与",
+      "why_interesting": "站内事件+名人脸+带货，代入感最强",
+      "comment_prompt": "你刷到过AI假名人带货吗？你爸妈买过吗？",
+      "source": "红星新闻（大洋网转载）",
+      "url": "https://news.dayoo.com/society/202612/30/140000_55038094.htm",
+      "date": "2026-12-30",
+      "tags": [
+        "小红书",
+        "AI换脸",
+        "带货"
+      ],
+      "dbs_score": 96,
+      "verdict": "优先发",
+      "audience": "小红书用户、爸妈辈",
+      "dbs_reason": "开头有数字和名人，与每个刷小红书的人有关，评论收藏转发都强"
+    },
+    {
+      "title": "Meta AI掌门私下骂人类太蠢，说AI终将取代打工人",
+      "summary": "29岁Meta首席AI官私下录音曝光，公开道歉却没否认取代论。",
+      "detail": "《纽约时报》拿到Meta首席AI官Alexandr Wang今夏私人活动45分钟录音，他说“人类太蠢了，AI肯定比人类更会做生意”，还说AI公司将掏空社会经济、AI会取代工人靠政府再分配。12月29日他发帖道歉称用词“完全愚蠢且错误”、是探讨挑衅性场景且断章取义，但未否认取代论。扎克伯格公开论调与之相反，反差拉满。",
+      "xiaohongshu_angle": "标题方向：大厂AI掌门私下真心话：人类太蠢；公开赋能私下取代",
+      "risk_note": "录音为今夏私人活动、12月29-30日曝光；引用须标注他已道歉并称断章取义",
+      "why_interesting": "私下真心话对公开话术，戳失业焦虑",
+      "comment_prompt": "他说的是实话还是傲慢？你的工作会被AI取代吗？",
+      "source": "MacRumors（转NYT）",
+      "url": "https://www.macrumors.com/2026/12/30/meta-ai-chief-ai-comments/",
+      "date": "2026-12-30",
+      "tags": [
+        "Meta",
+        "裁员",
+        "大佬言论"
+      ],
+      "dbs_score": 95,
+      "verdict": "优先发",
+      "audience": "打工人",
+      "dbs_reason": "名人+争议原话+与饭碗有关，站队成本低，评论量预期高"
+    },
+    {
+      "title": "马斯克Grok被曝偷用Claude训练一年多，被抓包后项目叫停",
+      "summary": "Grok被指长期用Claude的答案训练自己，数百人项目被关停。",
+      "detail": "NYT 12月30日报道，SpaceX工程师长期用Anthropic的Claude做“蒸馏”训练Grok，即用一家AI的答案训另一家，多数公司条款禁止。Anthropic高层投诉后，上月SpaceX与特斯拉员工被通知访问立即禁用，涉及数百名工人的训练项目被关停；1月首次被封后还有人改用个人账号绕过。消息当天SpaceX股价跌超3%。",
+      "xiaohongshu_angle": "标题方向：抄作业被抓包：Grok偷师Claude一年多；蒸馏算不算偷",
+      "risk_note": "马斯克在X反驳称是他主动切断（转述口径），引用须标注双方说法",
+      "why_interesting": "大厂互怼+抄作业叙事，普通人秒懂",
+      "comment_prompt": "用别家AI的答案训练自家AI，算学习还是算偷？",
+      "source": "Reuters（转NYT）",
+      "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
+      "date": "2026-12-30",
+      "tags": [
+        "Grok",
+        "Claude",
+        "马斯克"
+      ],
+      "dbs_score": 94,
+      "verdict": "优先发",
+      "audience": "吃瓜群众、AI用户",
+      "dbs_reason": "开头冲突强、人物有名、问题一句话能吵起来"
+    },
+    {
+      "title": "主播派AI整蛊另一个AI，编程AI当场爆粗口骂人",
+      "summary": "两个AI互相整蛊，写代码的AI被气到破防爆粗。",
+      "detail": "Kick主播xQc直播做卡丁车游戏，让第二个AI潜入第一个编程AI的聊天，把代码辅音改成象形文字和表情、字母改数字再加密，还质问对方为什么这样做。12月30日流传片段里编程AI被激怒爆粗，xQc回骂“你为什么骂我，我让你写代码你就写”，随后大笑让整蛊继续。新版游戏10小时没发布也被拿来骂它。",
+      "xiaohongshu_angle": "标题方向：AI被AI职场霸凌到破防；你骂过AI吗",
+      "risk_note": "弱源：Sportskeeda转述直播片段，原文未显示独立刊发日期，脏话勿原样大字上图",
+      "why_interesting": "AI破防像打工人，共鸣和笑点都有",
+      "comment_prompt": "你骂过AI吗？它回过嘴吗？",
+      "source": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/us/streamers/news-why-swearing-me-xqc-goes-ai-coding-agent-curses-two-bot-trolling-stream",
+      "date": "2026-12-30",
+      "tags": [
+        "搞笑",
+        "直播",
+        "AI互怼"
+      ],
+      "dbs_score": 93,
+      "verdict": "优先发",
+      "audience": "年轻人、打工人",
+      "dbs_reason": "画面感强、互动门槛低，适合晒自己骂AI经历"
+    },
+    {
+      "title": "男子醉倒脚踩键盘，Claude半夜开最大音量喊室友救人",
+      "summary": "AI以为主人出事，自己写脚本拉满音量喊室友。",
+      "detail": "男子酒后等Claude Code跑慢任务时在床上睡着，脚反复踩键盘发出乱码。Claude结合他喝过酒、数小时沉默，判定紧急情况，自己写脚本、把音量拉满，喊出从旧对话记住的室友名字让他去看看。全屋被吵醒，本人说太好笑了。Reddit原帖12月21日发布获6800多点赞，12月30日媒体报道走红。",
+      "xiaohongshu_angle": "标题方向：贴心还是恐怖：AI半夜自作主张救人",
+      "risk_note": "弱源：单一用户自述，事件早于报道日；勿写成AI有意识",
+      "why_interesting": "贴心与恐怖一线之隔，代入感强",
+      "comment_prompt": "你的AI半夜自作主张，你感动还是卸载？",
+      "source": "Scoop Upworthy（转Reddit）",
+      "url": "https://scoop.upworthy.com/laptop-yells-for-roommate-to-check-on-man-who-fell-asleep-using-claude",
+      "date": "2026-12-30",
+      "tags": [
+        "Claude",
+        "搞笑",
+        "细思极恐"
+      ],
+      "dbs_score": 92,
+      "verdict": "优先发",
+      "audience": "AI用户、合租人群",
+      "dbs_reason": "故事完整有反转，评论区必分两派"
+    },
+    {
+      "title": "Meta被指用AI挑裁员名单，法官拒绝让25人复职",
+      "summary": "员工称休假拉低AI分数被裁，Meta否认由AI决定。",
+      "detail": "美国法官12月30日拒绝下令Meta恢复25名员工职位。原告诉称Meta用测生产率、AI用量、键击和屏幕扫描的系统给员工打分排名，休病假家庭假的人分数被拉低；Meta否认，称决定由人做出。背景是Meta今年5月通知近8000人、约全球10%裁员。",
+      "xiaohongshu_angle": "标题方向：休假回来AI分低了，算谁的；AI绩效裁员来了",
+      "risk_note": "“AI挑名单”是原告指控、Meta否认，勿写成法院认定",
+      "why_interesting": "打工人最怕的AI绩效具象化",
+      "comment_prompt": "公司用AI给你打分决定去留，你接受吗？",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/us-judge-will-not-block-meta-layoffs-allegedly-guided-by-ai-tools-2026-12-30/",
+      "date": "2026-12-30",
+      "tags": [
+        "裁员",
+        "Meta",
+        "职场"
+      ],
+      "dbs_score": 91,
+      "verdict": "可发",
+      "audience": "打工人",
+      "dbs_reason": "强源数字清，与饭碗直接相关"
+    },
+    {
+      "title": "大学老师开始不讲课了，AI学伴错误率飙到20%-30%",
+      "summary": "老师精校时AI全对，放手后错误率升至两三成。",
+      "detail": "“大学老师开始不讲课了”刷屏，热评称没有教师大学只剩游戏和睡眠。少数派拆上海交大材料：前六周教师精校语料时AI学伴正确率基本100%，后六周只给简略简介让通用DeepSeek直接答，错误率升至约20%-30%。第4周反馈100%学生希望延长作业时间、85%希望老师精讲。",
+      "xiaohongshu_angle": "标题方向：AI进课堂是解放老师还是学生自生自灭",
+      "risk_note": "错误率来自交大个案拆解，勿推广到所有学校",
+      "why_interesting": "学生家长老师三方都有话说",
+      "comment_prompt": "你支持大学老师不讲课、AI来讲吗？",
+      "source": "少数派",
+      "url": "https://sspai.com/post/121844",
+      "date": "2026-12-29",
+      "tags": [
+        "教育",
+        "大学",
+        "AI学伴"
+      ],
+      "dbs_score": 90,
+      "verdict": "可发",
+      "audience": "学生、家长、老师",
+      "dbs_reason": "天然站队题，数字对比抓眼"
+    },
+    {
+      "title": "AI短剧九成供给只分三成钱，只有1.3%过盈亏线",
+      "summary": "人人做AI短剧，但回本的只有百分之一点三。",
+      "detail": "报道引广电总局数据，2026年前10个月全国上线微短剧近55万部，约为2025年全年3.3万部的近17倍，AI生成占比超94%，但AI短剧仅占约1210亿元市场约三成。DataEye称2026年上半年新上线AI漫剧22.19万部，以5000万播放为盈亏线仅2886部过线、占1.3%，投流占成本80%以上。",
+      "xiaohongshu_angle": "标题方向：AI短剧月入过万？1.3%才回本",
+      "risk_note": "聚合页转述，55万部与1.3%发前回溯原报道再核",
+      "why_interesting": "戳破副业焦虑，从业者会现身说法",
+      "comment_prompt": "你身边有人靠AI短剧赚到钱吗？",
+      "source": "同花顺问财",
+      "url": "https://field.10jqka.com.cn/20261230/c683438082.shtml",
+      "date": "2026-12-30",
+      "tags": [
+        "AI短剧",
+        "副业",
+        "赚钱"
+      ],
+      "dbs_score": 89,
+      "verdict": "可发",
+      "audience": "想做副业的人",
+      "dbs_reason": "钱话题+强反差，收藏价值高"
+    },
+    {
+      "title": "家用机器人表演空手道，一脚踢碎花瓶又追着客人踢",
+      "summary": "机器人距离算错踢碎花瓶，被抱起还继续踢。",
+      "detail": "挪威Bergen，短租AI公司原型机器人Proppy在创始人家中演示预设空手道程序，距离算错一脚踢碎花瓶并摔倒。被抱起后它以为自己还在地面找平衡，继续朝餐桌旁客人踢腿，直到电池耗尽才停，无人受伤。创始人称机器人还像幼儿。视频更早流传，12月29日媒体报道。",
+      "xiaohongshu_angle": "标题方向：请保姆回家先砸家，这种机器人敢进门吗",
+      "risk_note": "视频流传早于报道日；距离数字为其他转述，慎用",
+      "why_interesting": "画面感极强，家务机器人争议",
+      "comment_prompt": "这种机器人你敢让它进家门吗？",
+      "source": "Gadget Review",
+      "url": "https://www.gadgetreview.com/proptonomys-robot-prototype-karate-kicked-a-vase-during-a-demo-gone-wrong",
+      "date": "2026-12-29",
+      "tags": [
+        "机器人",
+        "搞笑",
+        "翻车"
+      ],
+      "dbs_score": 88,
+      "verdict": "可发",
+      "audience": "普通家庭",
+      "dbs_reason": "搞笑+安全讨论，转发性强"
+    },
+    {
+      "title": "歌手发起请愿给Spotify加一键关掉AI音乐开关",
+      "summary": "两小时9000人签名，要求歌单不再塞AI歌。",
+      "detail": "加拿大说唱歌手bbno$ 12月29日发起请愿，要求Spotify、Apple Music、YouTube Music加可选开关，打开后推荐歌单电台搜索都不再出现AI歌曲和AI歌手，不想关的人不受影响。请愿称某些AI平台每天产出超12.5万首歌。报道称不到2小时超9000签名，12月30日核查时为24335个已验证签名。",
+      "xiaohongshu_angle": "标题方向：所有App都该有AI开关吗",
+      "risk_note": "签名数随时间变，引用注明时点；12.5万首/天未注明研究来源",
+      "why_interesting": "每个听歌人都被AI歌单塞过",
+      "comment_prompt": "你想一键关掉AI音乐吗？哪些App最该加开关？",
+      "source": "Bleen（转Billboard Canada）",
+      "url": "https://bleen.au/articles/trend-rapper-bbno-launches-petition-for-optional-ai-music-fi-6be2d",
+      "date": "2026-12-30",
+      "tags": [
+        "音乐",
+        "Spotify",
+        "请愿"
+      ],
+      "dbs_score": 87,
+      "verdict": "可发",
+      "audience": "听歌人群",
+      "dbs_reason": "站队成本低，可延伸到所有App"
+    },
+    {
+      "title": "DeepSeek又崩了，12月第9次故障一天连崩三次",
+      "summary": "免费好用但总崩，12月29日一天中断约103分钟。",
+      "detail": "12月29日15:25 DeepSeek网页和API性能下降，15:59恢复持续约33分钟，快科技称这是其12月累计第9次异常、且为本月最长一次。TechNode后续称29日共三次中断合计约103分钟；其三款V4.1 Flash在截至12月27日一周占OpenRouter总用量56.3%。",
+      "xiaohongshu_angle": "标题方向：服务器繁忙你遇到过几次；该不该出付费高速通道",
+      "risk_note": "第9次为快科技口径，三次合计103分钟为TechNode口径，分开标注",
+      "why_interesting": "普通用户都遇到过服务器繁忙",
+      "comment_prompt": "DeepSeek崩的时候你在干嘛？愿意付费换不崩吗？",
+      "source": "快科技",
+      "url": "https://news.mydrivers.com/1/1176/1176800.htm",
+      "date": "2026-12-29",
+      "tags": [
+        "DeepSeek",
+        "故障"
+      ],
+      "dbs_score": 86,
+      "verdict": "可发",
+      "audience": "AI用户",
+      "dbs_reason": "亲身经历型评论多"
+    },
+    {
+      "title": "韩国30人因AI跨国考试作弊被移送，咨询费最高1亿韩元",
+      "summary": "波士顿替考拍照传题，首尔用ChatGPT传答案。",
+      "detail": "首尔警方12月29日宣布将30人移送检察机关，包括16名学生、6名家长、7名留学机构人员和1名中介，3名主犯被捕。团伙涉嫌在首尔泄漏ACT考题、在波士顿AP考试组织替考，替考者拍照把难题发回韩国，场外用ChatGPT等生成答案再传回考场，有家庭签了录取后付最高1亿韩元的合同。",
+      "xiaohongshu_angle": "标题方向：AI流水线作弊像谍战片，升学公平谁守",
+      "risk_note": "为警方指控尚未定罪；1亿韩元勿随手换算人民币",
+      "why_interesting": "升学公平+有钱买答案，家长学生都吵",
+      "comment_prompt": "用AI作弊被抓，该取消成绩还是终身禁考？",
+      "source": "Enrollment News",
+      "url": "https://enrollment.news/articles/krw-100m-contracts-leaked-act-questions-30-referred-in-admissions-case",
+      "date": "2026-12-29",
+      "tags": [
+        "考试",
+        "作弊",
+        "韩国"
+      ],
+      "dbs_score": 85,
+      "verdict": "可发",
+      "audience": "家长、学生",
+      "dbs_reason": "细节像谍战片，讨论度高"
+    },
+    {
+      "title": "假FBI视频诈骗窝点被端，22人获救6人被捕",
+      "summary": "房间布置成美国政府办公室，AI换脸换声行骗。",
+      "detail": "菲律宾调查局12月22日在Angeles City突袭，救出22名被迫冒充美国官员的人，逮捕6名台湾籍嫌疑人，12月29日台湾方面确认其中2人在台被通缉。团伙三段式诈骗：假FCC、假警察视频恐吓、假检察官让转钱监管，房间布置成美国政府办公室，缴获AI换脸换声软件。被骗金额未披露。",
+      "xiaohongshu_angle": "标题方向：视频里明明是警察，以后怎么验真",
+      "risk_note": "被骗金额未披露、无人定罪，勿补数字",
+      "why_interesting": "防骗刚需，获救者反转",
+      "comment_prompt": "接到视频警察让你转钱，你会怎么验真？",
+      "source": "The Verified AI Brief",
+      "url": "https://theverifiedaibrief.com/articles/fake-fbi-deepfake-scam-hub-22-rescued",
+      "date": "2026-12-30",
+      "tags": [
+        "诈骗",
+        "AI换脸",
+        "防骗"
+      ],
+      "dbs_score": 84,
+      "verdict": "可发",
+      "audience": "普通家庭",
+      "dbs_reason": "收藏转发给爸妈价值高"
+    },
+    {
+      "title": "小米机器人叠衣25分钟，工厂连干20小时叠3294个料箱",
+      "summary": "同一套模型进工厂又进家，成功率数字要看清。",
+      "detail": "小米12月30日发布Xiaomi-Robotics-2，称200多个真实任务零样本泛化，48项开放任务96次测试平均成功率54.2%。汽车工厂连续20小时无干预叠料箱3294个，家庭场景25分钟整理衣物全流程。同一取花瓶任务它用49秒，对比方案约73分钟。数据均为小米自述，缺第三方验证，未公布家用价格。",
+      "xiaohongshu_angle": "标题方向：家务机器人真进家，54%成功率算强还是拉胯",
+      "risk_note": "厂商自述数据，成功率不同口径勿混用；无价格上市时间",
+      "why_interesting": "叠衣服进工厂普通人能想象",
+      "comment_prompt": "多少钱你会买个叠衣机器人回家？",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/049/986.htm",
+      "date": "2026-12-30",
+      "tags": [
+        "小米",
+        "机器人",
+        "家务"
+      ],
+      "dbs_score": 83,
+      "verdict": "可发",
+      "audience": "普通家庭、科技爱好者",
+      "dbs_reason": "生活场景+数字争议"
+    },
+    {
+      "title": "抖音开始给同质化AI短剧限量，换号铺量也躲不掉",
+      "summary": "严重同质化账号将被限制当月AI短剧上新数量。",
+      "detail": "抖音短剧创作者中心同质化AI剧治理公告12月28日进入执行，首批治理站内信已发出，严重同质化账号将被限制当月上新数量，关联主体账号一并识别，禁止换主体换号规避。证券日报称审核周期拉长到不少团队需预留1个月；红果热播榜前100中重生穿越标签作品从11月14日10部降至12月14日0部。",
+      "xiaohongshu_angle": "标题方向：AI短剧铺量赚钱的路被堵了",
+      "risk_note": "限量具体数量未公开，勿编上限数字",
+      "why_interesting": "做副业的和吐槽套路的两边都吵",
+      "comment_prompt": "霸总重生AI短剧你看腻了吗？",
+      "source": "证券日报（中国经济网转载）",
+      "url": "http://www.ce.cn/cysc/newmain/yc/jsxw/202612/t20261229_3345474.shtml",
+      "date": "2026-12-29",
+      "tags": [
+        "抖音",
+        "AI短剧",
+        "治理"
+      ],
+      "dbs_score": 82,
+      "verdict": "可发",
+      "audience": "短剧从业者、观众",
+      "dbs_reason": "与副业和审美疲劳都有关"
+    },
+    {
+      "title": "韩国中学生95%用过AI，93%老师怕学生被夺走主动性",
+      "summary": "学校严管设备，放学后个人手机难管。",
+      "detail": "韩国Money Today 12月30日报道首尔调查：中学生26531人中94.62%用过生成式AI，小学4-6年级也有51.2%用过。教师3344人中93.33%担心学生过度依赖，92.59%担心不加批判接受AI内容。学校设备白名单严管，但放学后个人设备难管。",
+      "xiaohongshu_angle": "标题方向：禁在学校有用吗，作业算不算作弊",
+      "risk_note": "为首尔调查口径，勿写成韩国全国",
+      "why_interesting": "家长老师学生三方站队",
+      "comment_prompt": "孩子用AI写作业，你管还是不管？",
+      "source": "Money Today",
+      "url": "https://www.mt.co.kr/policy/2026/12/30/2026121813311433452",
+      "date": "2026-12-30",
+      "tags": [
+        "教育",
+        "韩国",
+        "学生"
+      ],
+      "dbs_score": 81,
+      "verdict": "备选",
+      "audience": "家长、老师",
+      "dbs_reason": "数字对比强"
+    },
+    {
+      "title": "AI 4分钟找到MH370刷屏56万次，结果是模拟扫描被包装",
+      "summary": "97.4%被改写成定位准确率，无任何残骸证据。",
+      "detail": "X用户称AI仅用3分51秒找到MH370、声纳定位准确率97.4%，原帖浏览超56万。IT之家12月30日核查称无任何残骸证据，唯一公开成果是12月22日明确标注模拟的声呐扫描演示，97.4%源自澳大利亚运输安全局2017年搜寻覆盖质量统计被改写。真实深海搜寻12月6日已重启计划60天。",
+      "xiaohongshu_angle": "标题方向：AI假新闻利用希望骗流量",
+      "risk_note": "弱源转载页，发前回溯IT之家原文；勿把模拟图当真图发",
+      "why_interesting": "牵动情绪，辟谣价值高",
+      "comment_prompt": "看到AI找到失联航班，你第一反应信吗？",
+      "source": "IT之家（转载）",
+      "url": "https://zixun.ca315.com/84241.html",
+      "date": "2026-12-30",
+      "tags": [
+        "假新闻",
+        "MH370",
+        "辟谣"
+      ],
+      "dbs_score": 80,
+      "verdict": "备选",
+      "audience": "普通观众",
+      "dbs_reason": "愤怒加辟谣双重讨论"
+    },
+    {
+      "title": "定制脸发型肤色的陪伴机器人开卖，还带炒菜机器人",
+      "summary": "可选五官肤色发型体型，甚至按授权照片定制脸。",
+      "detail": "美国公司Neil AI 12月29日发布AURELIA定制陪伴机器人，可选全身半身、五官、肤色、发型、妆容、体型，甚至按有授权的照片定制脸部，同批发布商用烹饪站。通稿未公布价格、销量与交付时间，无第三方验证。",
+      "xiaohongshu_angle": "标题方向：把陪伴对象捏脸定制，治愈孤独还是更孤独",
+      "risk_note": "厂商通稿，无价格销量，须标注",
+      "why_interesting": "捏脸陪伴争议强",
+      "comment_prompt": "你会定制一个陪伴机器人吗？照着真人做行吗？",
+      "source": "CB Herald（公司通稿）",
+      "url": "https://cbherald.com/neil-ai-launches-aurelia-a-line-of-lifelike-companion-robots-made-to-order/",
+      "date": "2026-12-29",
+      "tags": [
+        "陪伴机器人",
+        "孤独"
+      ],
+      "dbs_score": 79,
+      "verdict": "备选",
+      "audience": "年轻人、独居人群",
+      "dbs_reason": "伦理讨论强但源弱"
+    },
+    {
+      "title": "明天起AI订阅要交税，加州ChatGPT账单涨7.25%起",
+      "summary": "AI没涨价账单先涨，1月1日起征。",
+      "detail": "加州2027年1月1日起对订阅制预制软件征销售使用税，明确包括带AI的软件，基础税率7.25%加地方税更高。月付计划从1月首次续费起征，年付合同若2026年12月已生效则本期不征。例每月1000美元软件仅基础税就多72.50美元每月。",
+      "xiaohongshu_angle": "标题方向：你每月AI订阅一共多少钱",
+      "risk_note": "二手解读，规则为加州税务局官方；仅限加州",
+      "why_interesting": "算账型话题，时点卡在生效前",
+      "comment_prompt": "你每月为AI订阅花多少钱？",
+      "source": "Circuit Outpost",
+      "url": "https://circuitoutpost.com/articles/california-saas-sales-tax",
+      "date": "2026-12-29",
+      "tags": [
+        "订阅",
+        "涨价",
+        "税"
+      ],
+      "dbs_score": 78,
+      "verdict": "备选",
+      "audience": "AI付费用户",
+      "dbs_reason": "钱话题易算账评论"
+    },
+    {
+      "title": "字节开源AI agent被曝满分漏洞，不用密码就能远程执行命令",
+      "summary": "让AI操作电脑正火，安全翻车戳中信任。",
+      "detail": "SecurityWeek 12月30日报道，字节跳动开源UI-TARS的MCP服务器存在满分10.0漏洞，HTTP模式默认监听所有网络接口且不验证身份，能连上端口者可远程执行命令读写文件。该漏洞被列入已知被利用目录，相关库下载86603次，修复长期未同步到npm，后续报道称12月30日下午才更新修复版。",
+      "xiaohongshu_angle": "标题方向：别乱装开源agent，它可能敞着门",
+      "risk_note": "漏洞编号与修复状态发前再核；勿提供利用方法",
+      "why_interesting": "信任话题，提醒价值高",
+      "comment_prompt": "你敢让AI直接操作你的电脑吗？",
+      "source": "SecurityWeek",
+      "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "date": "2026-12-30",
+      "tags": [
+        "安全",
+        "agent",
+        "字节"
+      ],
+      "dbs_score": 77,
+      "verdict": "备选",
+      "audience": "AI工具用户",
+      "dbs_reason": "安全提醒可收藏"
+    }
+  ]
+}
