@@ -112,5 +112,43 @@
    ],
    "copy": "packs/2026-12-31/03-grok-copy/xiaohongshu.md"
   }
+ ],
+ "2027-01-01": [
+  {
+   "slug": "01-pangram",
+   "title": "改一个词，AI检测器从100% AI变100%真人",
+   "images": [
+    "packs/2027-01-01/01-pangram/images/01-01-pangram-1.jpg",
+    "packs/2027-01-01/01-pangram/images/02-01-pangram-2.jpg",
+    "packs/2027-01-01/01-pangram/images/03-01-pangram-3.jpg",
+    "packs/2027-01-01/01-pangram/images/04-01-pangram-4.jpg",
+    "packs/2027-01-01/01-pangram/images/05-01-pangram-5.jpg"
+   ],
+   "copy": "packs/2027-01-01/01-pangram/xiaohongshu.md"
+  },
+  {
+   "slug": "02-fengji",
+   "title": "冯骥说AI赚的钱该分给每个人，你同意吗",
+   "images": [
+    "packs/2027-01-01/02-fengji/images/01-02-fengji-1.jpg",
+    "packs/2027-01-01/02-fengji/images/02-02-fengji-2.jpg",
+    "packs/2027-01-01/02-fengji/images/03-02-fengji-3.jpg",
+    "packs/2027-01-01/02-fengji/images/04-02-fengji-4.jpg",
+    "packs/2027-01-01/02-fengji/images/05-02-fengji-5.jpg"
+   ],
+   "copy": "packs/2027-01-01/02-fengji/xiaohongshu.md"
+  },
+  {
+   "slug": "03-chatgpt-privacy",
+   "title": "隐私开关全关，ChatGPT照样上传你的文件",
+   "images": [
+    "packs/2027-01-01/03-chatgpt-privacy/images/01-03-chatgpt-privacy-1.jpg",
+    "packs/2027-01-01/03-chatgpt-privacy/images/02-03-chatgpt-privacy-2.jpg",
+    "packs/2027-01-01/03-chatgpt-privacy/images/03-03-chatgpt-privacy-3.jpg",
+    "packs/2027-01-01/03-chatgpt-privacy/images/04-03-chatgpt-privacy-4.jpg",
+    "packs/2027-01-01/03-chatgpt-privacy/images/05-03-chatgpt-privacy-5.jpg"
+   ],
+   "copy": "packs/2027-01-01/03-chatgpt-privacy/xiaohongshu.md"
+  }
  ]
 }

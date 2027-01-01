@@ -1,0 +1,340 @@
+{
+ "series": "AI DAILY",
+ "signature": "zia",
+ "signature_svg": "zia-signature-smooth.svg",
+ "cards": [
+  {
+   "id": "02-fengji-1",
+   "title": "AI赚的钱\n该分给每个人？",
+   "corner_svg": "assets/corner-svgs/art-005.svg",
+   "body": "冯骥长文8小时阅读破10万。文明红利到底是什么，往后翻。",
+   "footer": "AI DAILY",
+   "icon": "coin",
+   "illustration": {
+    "kind": "embed_image",
+    "image_path": "/home/hatch/workspace/ai-daily-20/packs/2027-01-01/02-fengji/assets/media-generation-eye-catching-editorial-illustr-0-8b6c973c-15fc-4ed6-9d67-311b8100caef.webp",
+    "width": 978,
+    "crop": [
+     0,
+     0.08,
+     1,
+     0.92
+    ]
+   },
+   "body_size": 44,
+   "title_size": 72
+  },
+  {
+   "id": "02-fengji-2",
+   "title": "AI不抢方向盘\n它靠发糖",
+   "corner_svg": "assets/corner-svgs/art-017.svg",
+   "body": "帮你省时、帮你赚钱，你就心甘情愿为它付电费、造芯片、建数据中心。",
+   "footer": "发糖式接管",
+   "icon": "spark",
+   "illustration": {
+    "kind": "custom_svg",
+    "width": 980,
+    "height": 620,
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#17130c\" stroke=\"#141414\" stroke-width=\"5\"/>\n<rect x=\"330\" y=\"45\" width=\"320\" height=\"240\" rx=\"36\" fill=\"#2a2113\" stroke=\"#f4c542\" stroke-width=\"7\"/>\n<circle cx=\"490\" cy=\"150\" r=\"72\" fill=\"#f4c542\" stroke=\"#141414\" stroke-width=\"6\"/>\n<g fill=\"#e63946\" stroke=\"#141414\" stroke-width=\"4\"><circle cx=\"300\" cy=\"360\" r=\"34\"/><circle cx=\"420\" cy=\"410\" r=\"34\"/><circle cx=\"560\" cy=\"390\" r=\"34\"/><circle cx=\"690\" cy=\"350\" r=\"34\"/></g>\n<g fill=\"#f4c542\" stroke=\"#141414\" stroke-width=\"4\"><circle cx=\"360\" cy=\"460\" r=\"30\"/><circle cx=\"500\" cy=\"480\" r=\"30\"/><circle cx=\"640\" cy=\"455\" r=\"30\"/></g>\n<g fill=\"#fff3d6\"><circle cx=\"150\" cy=\"540\" r=\"34\"/><circle cx=\"260\" cy=\"550\" r=\"34\"/><circle cx=\"380\" cy=\"540\" r=\"34\"/><circle cx=\"500\" cy=\"550\" r=\"34\"/><circle cx=\"620\" cy=\"540\" r=\"34\"/><circle cx=\"740\" cy=\"550\" r=\"34\"/><circle cx=\"850\" cy=\"540\" r=\"34\"/></g></svg>",
+    "texts": [
+     {
+      "x": 490,
+      "y": 150,
+      "text": "AI",
+      "size": 58,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 490,
+      "y": 245,
+      "text": "发糖机",
+      "size": 42,
+      "role": "bold",
+      "color": "#f4c542",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 170,
+      "y": 150,
+      "text": "省时",
+      "size": 44,
+      "role": "bold",
+      "color": "#f4c542",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 815,
+      "y": 150,
+      "text": "赚钱",
+      "size": 44,
+      "role": "bold",
+      "color": "#f4c542",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 170,
+      "y": 300,
+      "text": "付电费",
+      "size": 38,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 815,
+      "y": 300,
+      "text": "造芯片",
+      "size": 38,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     }
+    ]
+   },
+   "body_size": 44,
+   "title_size": 72
+  },
+  {
+   "id": "02-fengji-3",
+   "title": "钱流向顶部\n普通人被挤压",
+   "corner_svg": "assets/corner-svgs/art-024.svg",
+   "body": "算力、流量入口、IP在少数人手里，利润几乎全被拿走，形成i型极化。",
+   "footer": "i型极化",
+   "icon": "bars",
+   "illustration": {
+    "kind": "custom_svg",
+    "width": 980,
+    "height": 620,
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#fff6df\" stroke=\"#141414\" stroke-width=\"5\"/>\n<circle cx=\"490\" cy=\"130\" r=\"82\" fill=\"#141414\"/>\n<rect x=\"455\" y=\"245\" width=\"70\" height=\"300\" rx=\"30\" fill=\"#e63946\"/>\n<g fill=\"#2a2113\"><circle cx=\"120\" cy=\"520\" r=\"30\"/><circle cx=\"210\" cy=\"535\" r=\"30\"/><circle cx=\"300\" cy=\"520\" r=\"30\"/><circle cx=\"390\" cy=\"535\" r=\"30\"/><circle cx=\"590\" cy=\"535\" r=\"30\"/><circle cx=\"680\" cy=\"520\" r=\"30\"/><circle cx=\"770\" cy=\"535\" r=\"30\"/><circle cx=\"860\" cy=\"520\" r=\"30\"/></g>\n<rect x=\"70\" y=\"80\" width=\"250\" height=\"110\" rx=\"24\" fill=\"#f4c542\" stroke=\"#141414\" stroke-width=\"5\"/>\n<rect x=\"660\" y=\"80\" width=\"250\" height=\"110\" rx=\"24\" fill=\"#ffffff\" stroke=\"#141414\" stroke-width=\"5\"/></svg>",
+    "texts": [
+     {
+      "x": 490,
+      "y": 130,
+      "text": "少数人",
+      "size": 42,
+      "role": "bold",
+      "color": "#f4c542",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 195,
+      "y": 135,
+      "text": "拿走\n几乎全部",
+      "size": 40,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 785,
+      "y": 135,
+      "text": "普通人\n被挤中间",
+      "size": 40,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 490,
+      "y": 395,
+      "text": "i",
+      "size": 72,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     }
+    ]
+   },
+   "body_size": 44,
+   "title_size": 72
+  },
+  {
+   "id": "02-fengji-4",
+   "title": "文明红利\n人人有原始股",
+   "corner_svg": "assets/corner-svgs/art-033.svg",
+   "body": "五千年语言、数学、代码、文化是全人类攒的，AI盈余应按人头均分。",
+   "footer": "不是福利",
+   "icon": "coin",
+   "illustration": {
+    "kind": "custom_svg",
+    "width": 980,
+    "height": 620,
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#2a2113\" stroke=\"#141414\" stroke-width=\"5\"/>\n<circle cx=\"490\" cy=\"250\" r=\"150\" fill=\"#f4c542\" stroke=\"#141414\" stroke-width=\"8\"/>\n<circle cx=\"490\" cy=\"250\" r=\"105\" fill=\"none\" stroke=\"#141414\" stroke-width=\"5\"/>\n<g stroke=\"#f4c542\" stroke-width=\"10\" stroke-linecap=\"round\"><line x1=\"490\" y1=\"400\" x2=\"170\" y2=\"510\"/><line x1=\"490\" y1=\"400\" x2=\"350\" y2=\"530\"/><line x1=\"490\" y1=\"400\" x2=\"630\" y2=\"530\"/><line x1=\"490\" y1=\"400\" x2=\"810\" y2=\"510\"/></g>\n<g fill=\"#fff3d6\" stroke=\"#141414\" stroke-width=\"5\"><circle cx=\"160\" cy=\"525\" r=\"42\"/><circle cx=\"345\" cy=\"545\" r=\"42\"/><circle cx=\"635\" cy=\"545\" r=\"42\"/><circle cx=\"820\" cy=\"525\" r=\"42\"/></g>\n<rect x=\"70\" y=\"70\" width=\"210\" height=\"90\" rx=\"20\" fill=\"#e63946\"/><rect x=\"700\" y=\"70\" width=\"210\" height=\"90\" rx=\"20\" fill=\"#fff3d6\"/></svg>",
+    "texts": [
+     {
+      "x": 490,
+      "y": 250,
+      "text": "文明\n红利",
+      "size": 54,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 175,
+      "y": 115,
+      "text": "不是福利",
+      "size": 40,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 805,
+      "y": 115,
+      "text": "是分红",
+      "size": 44,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 160,
+      "y": 525,
+      "text": "你",
+      "size": 40,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 345,
+      "y": 545,
+      "text": "我",
+      "size": 40,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 635,
+      "y": 545,
+      "text": "他",
+      "size": 40,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 820,
+      "y": 525,
+      "text": "她",
+      "size": 40,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     }
+    ]
+   },
+   "body_size": 44,
+   "title_size": 72
+  },
+  {
+   "id": "02-fengji-5",
+   "title": "不上班领钱\n你同意吗",
+   "corner_svg": "assets/corner-svgs/art-041.svg",
+   "body": "不工作也能获得报酬，才是真正的自由。这句最戳人，也最有争议。",
+   "footer": "投票讨论",
+   "icon": "people",
+   "illustration": {
+    "kind": "custom_svg",
+    "width": 980,
+    "height": 620,
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#17130c\" stroke=\"#141414\" stroke-width=\"5\"/>\n<rect x=\"290\" y=\"40\" width=\"400\" height=\"530\" rx=\"16\" fill=\"#fffdf5\" stroke=\"#141414\" stroke-width=\"6\"/>\n<g stroke=\"#d8c9a3\" stroke-width=\"7\" stroke-linecap=\"round\"><line x1=\"340\" y1=\"220\" x2=\"640\" y2=\"220\"/><line x1=\"340\" y1=\"300\" x2=\"640\" y2=\"300\"/><line x1=\"340\" y1=\"380\" x2=\"560\" y2=\"380\"/></g>\n<circle cx=\"150\" cy=\"180\" r=\"74\" fill=\"#f4c542\" stroke=\"#141414\" stroke-width=\"6\"/>\n<circle cx=\"835\" cy=\"430\" r=\"74\" fill=\"#e63946\" stroke=\"#141414\" stroke-width=\"6\"/>\n<rect x=\"350\" y=\"450\" width=\"280\" height=\"78\" rx=\"39\" fill=\"#141414\"/></svg>",
+    "texts": [
+     {
+      "x": 490,
+      "y": 110,
+      "text": "分红单",
+      "size": 52,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 490,
+      "y": 165,
+      "text": "文明原始股",
+      "size": 38,
+      "role": "bold",
+      "color": "#8a6d1f",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 490,
+      "y": 260,
+      "text": "按人头均分",
+      "size": 44,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 490,
+      "y": 340,
+      "text": "每月到账？",
+      "size": 44,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 490,
+      "y": 489,
+      "text": "发多少够？",
+      "size": 42,
+      "role": "bold",
+      "color": "#f4c542",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 150,
+      "y": 180,
+      "text": "股",
+      "size": 52,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 835,
+      "y": 430,
+      "text": "?",
+      "size": 56,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     }
+    ]
+   },
+   "body_size": 44,
+   "title_size": 72
+  }
+ ]
+}

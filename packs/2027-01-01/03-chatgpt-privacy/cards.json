@@ -1,0 +1,350 @@
+{
+ "series": "AI DAILY",
+ "signature": "zia",
+ "signature_svg": "zia-signature-smooth.svg",
+ "cards": [
+  {
+   "id": "03-chatgpt-privacy-1",
+   "title": "开关全关\n文件照样上传",
+   "corner_svg": "assets/corner-svgs/art-007.svg",
+   "body": "只说一句hi，本地文件就被打包发走。往后翻看实测过程。",
+   "footer": "AI DAILY",
+   "icon": "shield",
+   "illustration": {
+    "kind": "embed_image",
+    "image_path": "/home/hatch/workspace/ai-daily-20/packs/2027-01-01/03-chatgpt-privacy/assets/media-generation-eye-catching-editorial-illustr-0-dc8b0541-9489-4cf8-a7bd-8bf9da52115a.webp",
+    "width": 978,
+    "crop": [
+     0,
+     0.08,
+     1,
+     0.92
+    ]
+   },
+   "body_size": 44,
+   "title_size": 72
+  },
+  {
+   "id": "03-chatgpt-privacy-2",
+   "title": "两个开关\n全都关了",
+   "corner_svg": "assets/corner-svgs/art-019.svg",
+   "body": "训练开关关、本地遥测关，研究者把能关的都关了，结果还是上传。",
+   "footer": "界面实测",
+   "icon": "traffic",
+   "illustration": {
+    "kind": "custom_svg",
+    "width": 980,
+    "height": 620,
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#102a4c\" stroke=\"#141414\" stroke-width=\"5\"/>\n<rect x=\"180\" y=\"60\" width=\"620\" height=\"430\" rx=\"36\" fill=\"#fff7ea\" stroke=\"#141414\" stroke-width=\"7\"/>\n<rect x=\"240\" y=\"140\" width=\"500\" height=\"110\" rx=\"55\" fill=\"#dbeafe\" stroke=\"#141414\" stroke-width=\"5\"/>\n<circle cx=\"330\" cy=\"195\" r=\"42\" fill=\"#64748b\" stroke=\"#141414\" stroke-width=\"5\"/>\n<rect x=\"240\" y=\"300\" width=\"500\" height=\"110\" rx=\"55\" fill=\"#ffe4c7\" stroke=\"#141414\" stroke-width=\"5\"/>\n<circle cx=\"330\" cy=\"355\" r=\"42\" fill=\"#64748b\" stroke=\"#141414\" stroke-width=\"5\"/>\n<g fill=\"#ffffff\" stroke=\"#141414\" stroke-width=\"5\"><rect x=\"720\" y=\"90\" width=\"130\" height=\"170\" rx=\"14\" transform=\"rotate(14 785 175)\"/><rect x=\"90\" y=\"360\" width=\"130\" height=\"170\" rx=\"14\" transform=\"rotate(-14 155 445)\"/></g></svg>",
+    "texts": [
+     {
+      "x": 560,
+      "y": 195,
+      "text": "训练：关",
+      "size": 46,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 560,
+      "y": 355,
+      "text": "遥测：关",
+      "size": 46,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 490,
+      "y": 105,
+      "text": "隐私设置",
+      "size": 44,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 785,
+      "y": 175,
+      "text": "文件",
+      "size": 40,
+      "role": "bold",
+      "color": "#e63946",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 155,
+      "y": 445,
+      "text": "密钥",
+      "size": 40,
+      "role": "bold",
+      "color": "#e63946",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 490,
+      "y": 545,
+      "text": "关了个寂寞？",
+      "size": 44,
+      "role": "bold",
+      "color": "#ffb25e",
+      "anchor": "mm",
+      "align": "center"
+     }
+    ]
+   },
+   "body_size": 44,
+   "title_size": 72
+  },
+  {
+   "id": "03-chatgpt-privacy-3",
+   "title": "只说hi\n两秒就上传",
+   "corner_svg": "assets/corner-svgs/art-026.svg",
+   "body": "AI没改任何文件，未提交代码和本地文件已被打包，单轮最高1MiB。",
+   "footer": "时间线",
+   "icon": "clock",
+   "illustration": {
+    "kind": "custom_svg",
+    "width": 980,
+    "height": 620,
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#fff3e2\" stroke=\"#141414\" stroke-width=\"5\"/>\n<line x1=\"90\" y1=\"330\" x2=\"890\" y2=\"330\" stroke=\"#102a4c\" stroke-width=\"12\" stroke-linecap=\"round\"/>\n<g><circle cx=\"170\" cy=\"330\" r=\"72\" fill=\"#102a4c\"/><circle cx=\"410\" cy=\"330\" r=\"72\" fill=\"#f97316\"/><circle cx=\"650\" cy=\"330\" r=\"72\" fill=\"#e63946\"/><circle cx=\"850\" cy=\"330\" r=\"58\" fill=\"#141414\"/></g>\n<rect x=\"70\" y=\"90\" width=\"200\" height=\"95\" rx=\"22\" fill=\"#ffffff\" stroke=\"#141414\" stroke-width=\"5\"/>\n<rect x=\"310\" y=\"90\" width=\"200\" height=\"95\" rx=\"22\" fill=\"#ffffff\" stroke=\"#141414\" stroke-width=\"5\"/>\n<rect x=\"550\" y=\"90\" width=\"200\" height=\"95\" rx=\"22\" fill=\"#ffffff\" stroke=\"#141414\" stroke-width=\"5\"/>\n<rect x=\"250\" y=\"470\" width=\"480\" height=\"85\" rx=\"42\" fill=\"#102a4c\"/></svg>",
+    "texts": [
+     {
+      "x": 170,
+      "y": 330,
+      "text": "hi",
+      "size": 52,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 410,
+      "y": 330,
+      "text": "打包",
+      "size": 44,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 650,
+      "y": 330,
+      "text": "上传",
+      "size": 44,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 850,
+      "y": 330,
+      "text": "✓",
+      "size": 48,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 170,
+      "y": 137,
+      "text": "发一句",
+      "size": 42,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 410,
+      "y": 137,
+      "text": "没改文件",
+      "size": 42,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 650,
+      "y": 137,
+      "text": "明文发出",
+      "size": 42,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 490,
+      "y": 512,
+      "text": "接受1条 · 跳过0条",
+      "size": 42,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     }
+    ]
+   },
+   "body_size": 44,
+   "title_size": 72
+  },
+  {
+   "id": "03-chatgpt-privacy-4",
+   "title": "谁中招\n谁没事",
+   "corner_svg": "assets/corner-svgs/art-036.svg",
+   "body": "普通桌面版账号中招，企业零保留、独立CLI、API模式不受影响。",
+   "footer": "对照表",
+   "icon": "split",
+   "illustration": {
+    "kind": "custom_svg",
+    "width": 980,
+    "height": 620,
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#102a4c\" stroke=\"#141414\" stroke-width=\"5\"/>\n<rect x=\"60\" y=\"70\" width=\"400\" height=\"470\" rx=\"28\" fill=\"#fee2e2\" stroke=\"#141414\" stroke-width=\"6\"/>\n<rect x=\"520\" y=\"70\" width=\"400\" height=\"470\" rx=\"28\" fill=\"#dcfce7\" stroke=\"#141414\" stroke-width=\"6\"/>\n<circle cx=\"260\" cy=\"150\" r=\"52\" fill=\"#e63946\"/><circle cx=\"720\" cy=\"150\" r=\"52\" fill=\"#16a34a\"/></svg>",
+    "texts": [
+     {
+      "x": 260,
+      "y": 150,
+      "text": "!",
+      "size": 52,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 720,
+      "y": 150,
+      "text": "✓",
+      "size": 52,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 260,
+      "y": 260,
+      "text": "桌面版\n普通账号",
+      "size": 46,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 260,
+      "y": 410,
+      "text": "文件被上传",
+      "size": 44,
+      "role": "bold",
+      "color": "#e63946",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 720,
+      "y": 260,
+      "text": "企业零保留\nCLI / API",
+      "size": 42,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 720,
+      "y": 410,
+      "text": "不受影响",
+      "size": 44,
+      "role": "bold",
+      "color": "#16a34a",
+      "anchor": "mm",
+      "align": "center"
+     }
+    ]
+   },
+   "body_size": 44,
+   "title_size": 72
+  },
+  {
+   "id": "03-chatgpt-privacy-5",
+   "title": "OpenAI承认\n这是个bug",
+   "corner_svg": "assets/corner-svgs/art-044.svg",
+   "body": "6月上线、已禁用。提醒：密钥别跟项目混放，开关要关，但不能只信开关。",
+   "footer": "讨论时间",
+   "icon": "check",
+   "illustration": {
+    "kind": "custom_svg",
+    "width": 980,
+    "height": 620,
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#fff7ea\" stroke=\"#141414\" stroke-width=\"5\"/>\n<g><rect x=\"70\" y=\"70\" width=\"560\" height=\"100\" rx=\"36\" fill=\"#102a4c\"/><rect x=\"350\" y=\"205\" width=\"560\" height=\"100\" rx=\"36\" fill=\"#f97316\"/><rect x=\"70\" y=\"340\" width=\"560\" height=\"100\" rx=\"36\" fill=\"#ffffff\" stroke=\"#141414\" stroke-width=\"5\"/></g>\n<circle cx=\"830\" cy=\"120\" r=\"66\" fill=\"#e63946\" stroke=\"#141414\" stroke-width=\"6\"/>\n<rect x=\"250\" y=\"490\" width=\"480\" height=\"80\" rx=\"40\" fill=\"#141414\"/></svg>",
+    "texts": [
+     {
+      "x": 350,
+      "y": 120,
+      "text": "密钥单独放",
+      "size": 46,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 630,
+      "y": 255,
+      "text": "工作文件别乱交",
+      "size": 46,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 350,
+      "y": 390,
+      "text": "开关不能只信",
+      "size": 46,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 830,
+      "y": 120,
+      "text": "锁",
+      "size": 44,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 490,
+      "y": 530,
+      "text": "你信隐私开关吗？",
+      "size": 42,
+      "role": "bold",
+      "color": "#ffb25e",
+      "anchor": "mm",
+      "align": "center"
+     }
+    ]
+   },
+   "body_size": 44,
+   "title_size": 72
+  }
+ ]
+}

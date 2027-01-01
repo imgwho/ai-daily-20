@@ -1,0 +1,350 @@
+{
+ "series": "AI DAILY",
+ "signature": "zia",
+ "signature_svg": "zia-signature-smooth.svg",
+ "cards": [
+  {
+   "id": "01-pangram-1",
+   "title": "改一个词\n100% AI变真人",
+   "corner_svg": "assets/corner-svgs/art-003.svg",
+   "body": "同一篇帖子，只换一个词，检测器当场改口。往后翻看它怎么翻车。",
+   "footer": "AI DAILY",
+   "icon": "scale",
+   "illustration": {
+    "kind": "embed_image",
+    "image_path": "/home/hatch/workspace/ai-daily-20/packs/2027-01-01/01-pangram/assets/media-generation-eye-catching-editorial-illustr-0-80c8a746-f8ec-4dd0-befe-db7ef54996c4.webp",
+    "width": 978,
+    "crop": [
+     0,
+     0.08,
+     1,
+     0.92
+    ]
+   },
+   "body_size": 44,
+   "title_size": 72
+  },
+  {
+   "id": "01-pangram-2",
+   "title": "左边100% AI\n右边100%真人",
+   "corner_svg": "assets/corner-svgs/art-014.svg",
+   "body": "原文判100% AI，把两处Claude换成Chrome，立刻变100%真人。换成ChatGPT，又跳回去。",
+   "footer": "斜分对决",
+   "icon": "vs",
+   "illustration": {
+    "kind": "custom_svg",
+    "width": 980,
+    "height": 620,
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#fff3e8\" stroke=\"#141414\" stroke-width=\"5\"/>\n<polygon points=\"40,40 520,40 380,580 40,580\" fill=\"#e63946\"/>\n<polygon points=\"560,40 940,40 940,580 420,580\" fill=\"#0f766e\"/>\n<circle cx=\"490\" cy=\"310\" r=\"86\" fill=\"#fff7f0\" stroke=\"#141414\" stroke-width=\"7\"/>\n<rect x=\"90\" y=\"120\" width=\"300\" height=\"150\" rx=\"24\" fill=\"#fff7f0\" stroke=\"#141414\" stroke-width=\"5\" transform=\"rotate(-6 240 195)\"/>\n<rect x=\"600\" y=\"350\" width=\"300\" height=\"150\" rx=\"24\" fill=\"#fff7f0\" stroke=\"#141414\" stroke-width=\"5\" transform=\"rotate(5 750 425)\"/>\n<circle cx=\"180\" cy=\"470\" r=\"52\" fill=\"#141414\"/><circle cx=\"820\" cy=\"140\" r=\"52\" fill=\"#f4c542\" stroke=\"#141414\" stroke-width=\"5\"/></svg>",
+    "texts": [
+     {
+      "x": 240,
+      "y": 165,
+      "text": "Claude",
+      "size": 46,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 240,
+      "y": 225,
+      "text": "100% AI",
+      "size": 52,
+      "role": "bold",
+      "color": "#e63946",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 750,
+      "y": 395,
+      "text": "Chrome",
+      "size": 46,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 750,
+      "y": 455,
+      "text": "100%真人",
+      "size": 52,
+      "role": "bold",
+      "color": "#0f766e",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 490,
+      "y": 310,
+      "text": "只换\n一词",
+      "size": 40,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 180,
+      "y": 470,
+      "text": "判",
+      "size": 44,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 820,
+      "y": 140,
+      "text": "改",
+      "size": 44,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     }
+    ]
+   },
+   "body_size": 44,
+   "title_size": 72
+  },
+  {
+   "id": "01-pangram-3",
+   "title": "删个逗号\n结论就反转",
+   "corner_svg": "assets/corner-svgs/art-021.svg",
+   "body": "不止品牌名：开发者换成用户、指纹追踪换成追踪，甚至删一个逗号，都能翻盘。",
+   "footer": "放大镜看逗号",
+   "icon": "target",
+   "illustration": {
+    "kind": "custom_svg",
+    "width": 980,
+    "height": 620,
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#e6f4f1\" stroke=\"#141414\" stroke-width=\"5\"/>\n<rect x=\"190\" y=\"45\" width=\"520\" height=\"530\" rx=\"18\" fill=\"#fffdf5\" stroke=\"#141414\" stroke-width=\"6\"/>\n<g stroke=\"#b8c9c4\" stroke-width=\"8\" stroke-linecap=\"round\"><line x1=\"245\" y1=\"140\" x2=\"650\" y2=\"140\"/><line x1=\"245\" y1=\"205\" x2=\"650\" y2=\"205\"/><line x1=\"245\" y1=\"270\" x2=\"560\" y2=\"270\"/><line x1=\"245\" y1=\"400\" x2=\"650\" y2=\"400\"/><line x1=\"245\" y1=\"465\" x2=\"600\" y2=\"465\"/></g>\n<circle cx=\"730\" cy=\"330\" r=\"130\" fill=\"#ffe9a8\" fill-opacity=\"0.85\" stroke=\"#141414\" stroke-width=\"10\"/>\n<line x1=\"820\" y1=\"430\" x2=\"930\" y2=\"550\" stroke=\"#141414\" stroke-width=\"26\" stroke-linecap=\"round\"/>\n<circle cx=\"120\" cy=\"120\" r=\"62\" fill=\"#e63946\"/><rect x=\"60\" y=\"430\" width=\"150\" height=\"90\" rx=\"18\" fill=\"#0f766e\" stroke=\"#141414\" stroke-width=\"5\"/></svg>",
+    "texts": [
+     {
+      "x": 730,
+      "y": 330,
+      "text": ",",
+      "size": 120,
+      "role": "bold",
+      "color": "#e63946",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 450,
+      "y": 85,
+      "text": "检测报告单",
+      "size": 44,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 120,
+      "y": 120,
+      "text": "翻",
+      "size": 48,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 135,
+      "y": 475,
+      "text": "黑箱",
+      "size": 42,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 450,
+      "y": 335,
+      "text": "逗号没了\n人就变了？",
+      "size": 40,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     }
+    ]
+   },
+   "body_size": 44,
+   "title_size": 72
+  },
+  {
+   "id": "01-pangram-4",
+   "title": "致歉帖也被判\n100% AI写的",
+   "corner_svg": "assets/corner-svgs/art-008.svg",
+   "body": "Anthropic员工说发帖前测过、是真人写的，还是被截图公开处刑，骂他没诚意。",
+   "footer": "报告单三连",
+   "icon": "doc",
+   "illustration": {
+    "kind": "custom_svg",
+    "width": 980,
+    "height": 620,
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#fff7f0\" stroke=\"#141414\" stroke-width=\"5\"/>\n<rect x=\"70\" y=\"70\" width=\"840\" height=\"105\" rx=\"24\" fill=\"#fde2e2\" stroke=\"#141414\" stroke-width=\"5\"/>\n<rect x=\"70\" y=\"205\" width=\"840\" height=\"105\" rx=\"24\" fill=\"#d9efe9\" stroke=\"#141414\" stroke-width=\"5\"/>\n<rect x=\"70\" y=\"340\" width=\"840\" height=\"105\" rx=\"24\" fill=\"#fff0c2\" stroke=\"#141414\" stroke-width=\"5\"/>\n<circle cx=\"150\" cy=\"122\" r=\"38\" fill=\"#e63946\"/><circle cx=\"150\" cy=\"257\" r=\"38\" fill=\"#0f766e\"/><circle cx=\"150\" cy=\"392\" r=\"38\" fill=\"#f4c542\" stroke=\"#141414\" stroke-width=\"5\"/>\n<rect x=\"250\" y=\"480\" width=\"480\" height=\"80\" rx=\"40\" fill=\"#141414\"/></svg>",
+    "texts": [
+     {
+      "x": 520,
+      "y": 122,
+      "text": "致歉帖 → 100% AI",
+      "size": 46,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 520,
+      "y": 257,
+      "text": "换个词 → 100%真人",
+      "size": 46,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 520,
+      "y": 392,
+      "text": "删逗号 → 又反转",
+      "size": 46,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 150,
+      "y": 122,
+      "text": "!",
+      "size": 48,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 150,
+      "y": 257,
+      "text": "✓",
+      "size": 44,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 150,
+      "y": 392,
+      "text": "?",
+      "size": 44,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 490,
+      "y": 520,
+      "text": "CEO：还在改进",
+      "size": 42,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     }
+    ]
+   },
+   "body_size": 44,
+   "title_size": 72
+  },
+  {
+   "id": "01-pangram-5",
+   "title": "被冤枉时\n先留好证据",
+   "corner_svg": "assets/corner-svgs/art-030.svg",
+   "body": "AI率只能当参考，不能当判决。留草稿、留修改记录，比跟检测器吵架有用。",
+   "footer": "讨论时间",
+   "icon": "check",
+   "illustration": {
+    "kind": "custom_svg",
+    "width": 980,
+    "height": 620,
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#0f766e\" stroke=\"#141414\" stroke-width=\"5\"/>\n<rect x=\"300\" y=\"35\" width=\"380\" height=\"550\" rx=\"44\" fill=\"#fffdf5\" stroke=\"#141414\" stroke-width=\"7\"/>\n<rect x=\"440\" y=\"58\" width=\"100\" height=\"16\" rx=\"8\" fill=\"#141414\"/>\n<g><rect x=\"340\" y=\"120\" width=\"300\" height=\"92\" rx=\"20\" fill=\"#d9efe9\" stroke=\"#141414\" stroke-width=\"4\"/><rect x=\"340\" y=\"238\" width=\"300\" height=\"92\" rx=\"20\" fill=\"#fde2e2\" stroke=\"#141414\" stroke-width=\"4\"/><rect x=\"340\" y=\"356\" width=\"300\" height=\"92\" rx=\"20\" fill=\"#fff0c2\" stroke=\"#141414\" stroke-width=\"4\"/></g>\n<circle cx=\"150\" cy=\"180\" r=\"72\" fill=\"#f4c542\" stroke=\"#141414\" stroke-width=\"6\"/><circle cx=\"835\" cy=\"450\" r=\"72\" fill=\"#e63946\" stroke=\"#141414\" stroke-width=\"6\"/></svg>",
+    "texts": [
+     {
+      "x": 490,
+      "y": 166,
+      "text": "留草稿",
+      "size": 46,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 490,
+      "y": 284,
+      "text": "留修改记录",
+      "size": 46,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 490,
+      "y": 402,
+      "text": "别只信分数",
+      "size": 46,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 490,
+      "y": 510,
+      "text": "你被冤枉过吗？",
+      "size": 40,
+      "role": "bold",
+      "color": "#e63946",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 150,
+      "y": 180,
+      "text": "证",
+      "size": 52,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 835,
+      "y": 450,
+      "text": "?",
+      "size": 56,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     }
+    ]
+   },
+   "body_size": 44,
+   "title_size": 72
+  }
+ ]
+}
