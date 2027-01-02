@@ -1,78 +1,78 @@
 {
- "2026-12-29": [
+ "2027-01-02": [
   {
-   "slug": "01-ai-wedding",
-   "title": "AI先学会的不是取代你，是摸鱼",
+   "slug": "01-ai-gala",
+   "title": "全AI跨年晚会没一个真人，观众还撞脸了",
    "images": [
-    "packs/2026-12-29/01-ai-wedding/images/01-01-ai-wedding-1.jpg",
-    "packs/2026-12-29/01-ai-wedding/images/02-01-ai-wedding-2.jpg",
-    "packs/2026-12-29/01-ai-wedding/images/03-01-ai-wedding-3.jpg",
-    "packs/2026-12-29/01-ai-wedding/images/04-01-ai-wedding-4.jpg",
-    "packs/2026-12-29/01-ai-wedding/images/05-01-ai-wedding-5.jpg"
+    "packs/2027-01-02/01-ai-gala/images/01-01-ai-gala-1.jpg",
+    "packs/2027-01-02/01-ai-gala/images/02-01-ai-gala-2.jpg",
+    "packs/2027-01-02/01-ai-gala/images/03-01-ai-gala-3.jpg",
+    "packs/2027-01-02/01-ai-gala/images/04-01-ai-gala-4.jpg",
+    "packs/2027-01-02/01-ai-gala/images/05-01-ai-gala-5.jpg"
    ],
-   "copy": "packs/2026-12-29/01-ai-wedding/xiaohongshu.md"
+   "copy": "packs/2027-01-02/01-ai-gala/xiaohongshu.md"
   },
   {
-   "slug": "02-parrot",
-   "title": "教鹦鹉说话，AI把瓜子吃光了",
+   "slug": "02-ecovacs",
+   "title": "元旦第一天，我家扫地机器人集体罢工了",
    "images": [
-    "packs/2026-12-29/02-parrot/images/01-02-parrot-1.jpg",
-    "packs/2026-12-29/02-parrot/images/02-02-parrot-2.jpg",
-    "packs/2026-12-29/02-parrot/images/03-02-parrot-3.jpg",
-    "packs/2026-12-29/02-parrot/images/04-02-parrot-4.jpg",
-    "packs/2026-12-29/02-parrot/images/05-02-parrot-5.jpg"
+    "packs/2027-01-02/02-ecovacs/images/01-02-ecovacs-1.jpg",
+    "packs/2027-01-02/02-ecovacs/images/02-02-ecovacs-2.jpg",
+    "packs/2027-01-02/02-ecovacs/images/03-02-ecovacs-3.jpg",
+    "packs/2027-01-02/02-ecovacs/images/04-02-ecovacs-4.jpg",
+    "packs/2027-01-02/02-ecovacs/images/05-02-ecovacs-5.jpg"
    ],
-   "copy": "packs/2026-12-29/02-parrot/xiaohongshu.md"
+   "copy": "packs/2027-01-02/02-ecovacs/xiaohongshu.md"
   },
   {
-   "slug": "03-xiaohongshu-ai",
-   "title": "小红书AI新风口：不拼技术拼烟火气",
+   "slug": "03-claude-titles",
+   "title": "你的AI聊天标题，被送给外人两年半",
    "images": [
-    "packs/2026-12-29/03-xiaohongshu-ai/images/01-03-xiaohongshu-ai-1.jpg",
-    "packs/2026-12-29/03-xiaohongshu-ai/images/02-03-xiaohongshu-ai-2.jpg",
-    "packs/2026-12-29/03-xiaohongshu-ai/images/03-03-xiaohongshu-ai-3.jpg",
-    "packs/2026-12-29/03-xiaohongshu-ai/images/04-03-xiaohongshu-ai-4.jpg",
-    "packs/2026-12-29/03-xiaohongshu-ai/images/05-03-xiaohongshu-ai-5.jpg"
+    "packs/2027-01-02/03-claude-titles/images/01-03-claude-titles-1.jpg",
+    "packs/2027-01-02/03-claude-titles/images/02-03-claude-titles-2.jpg",
+    "packs/2027-01-02/03-claude-titles/images/03-03-claude-titles-3.jpg",
+    "packs/2027-01-02/03-claude-titles/images/04-03-claude-titles-4.jpg",
+    "packs/2027-01-02/03-claude-titles/images/05-03-claude-titles-5.jpg"
    ],
-   "copy": "packs/2026-12-29/03-xiaohongshu-ai/xiaohongshu.md"
+   "copy": "packs/2027-01-02/03-claude-titles/xiaohongshu.md"
   }
  ],
- "2026-12-30": [
+ "2027-01-01": [
   {
-   "slug": "01-emma",
-   "title": "让AI说100遍A，它崩了，背后竟是真人脸",
+   "slug": "01-pangram",
+   "title": "改一个词，AI检测器从100% AI变100%真人",
    "images": [
-    "packs/2026-12-30/01-emma/images/01-01-emma-1.jpg",
-    "packs/2026-12-30/01-emma/images/02-01-emma-2.jpg",
-    "packs/2026-12-30/01-emma/images/03-01-emma-3.jpg",
-    "packs/2026-12-30/01-emma/images/04-01-emma-4.jpg",
-    "packs/2026-12-30/01-emma/images/05-01-emma-5.jpg"
+    "packs/2027-01-01/01-pangram/images/01-01-pangram-1.jpg",
+    "packs/2027-01-01/01-pangram/images/02-01-pangram-2.jpg",
+    "packs/2027-01-01/01-pangram/images/03-01-pangram-3.jpg",
+    "packs/2027-01-01/01-pangram/images/04-01-pangram-4.jpg",
+    "packs/2027-01-01/01-pangram/images/05-01-pangram-5.jpg"
    ],
-   "copy": "packs/2026-12-30/01-emma/xiaohongshu.md"
+   "copy": "packs/2027-01-01/01-pangram/xiaohongshu.md"
   },
   {
-   "slug": "02-somebodygpt",
-   "title": "反过来了：真人假装AI答题，网站爆火",
+   "slug": "02-fengji",
+   "title": "冯骥说AI赚的钱该分给每个人，你同意吗",
    "images": [
-    "packs/2026-12-30/02-somebodygpt/images/01-02-somebodygpt-1.jpg",
-    "packs/2026-12-30/02-somebodygpt/images/02-02-somebodygpt-2.jpg",
-    "packs/2026-12-30/02-somebodygpt/images/03-02-somebodygpt-3.jpg",
-    "packs/2026-12-30/02-somebodygpt/images/04-02-somebodygpt-4.jpg",
-    "packs/2026-12-30/02-somebodygpt/images/05-02-somebodygpt-5.jpg"
+    "packs/2027-01-01/02-fengji/images/01-02-fengji-1.jpg",
+    "packs/2027-01-01/02-fengji/images/02-02-fengji-2.jpg",
+    "packs/2027-01-01/02-fengji/images/03-02-fengji-3.jpg",
+    "packs/2027-01-01/02-fengji/images/04-02-fengji-4.jpg",
+    "packs/2027-01-01/02-fengji/images/05-02-fengji-5.jpg"
    ],
-   "copy": "packs/2026-12-30/02-somebodygpt/xiaohongshu.md"
+   "copy": "packs/2027-01-01/02-fengji/xiaohongshu.md"
   },
   {
-   "slug": "03-ai-startup",
-   "title": "给3个AI各1000美元创业，77小时全亏",
+   "slug": "03-chatgpt-privacy",
+   "title": "隐私开关全关，ChatGPT照样上传你的文件",
    "images": [
-    "packs/2026-12-30/03-ai-startup/images/01-03-ai-startup-1.jpg",
-    "packs/2026-12-30/03-ai-startup/images/02-03-ai-startup-2.jpg",
-    "packs/2026-12-30/03-ai-startup/images/03-03-ai-startup-3.jpg",
-    "packs/2026-12-30/03-ai-startup/images/04-03-ai-startup-4.jpg",
-    "packs/2026-12-30/03-ai-startup/images/05-03-ai-startup-5.jpg"
+    "packs/2027-01-01/03-chatgpt-privacy/images/01-03-chatgpt-privacy-1.jpg",
+    "packs/2027-01-01/03-chatgpt-privacy/images/02-03-chatgpt-privacy-2.jpg",
+    "packs/2027-01-01/03-chatgpt-privacy/images/03-03-chatgpt-privacy-3.jpg",
+    "packs/2027-01-01/03-chatgpt-privacy/images/04-03-chatgpt-privacy-4.jpg",
+    "packs/2027-01-01/03-chatgpt-privacy/images/05-03-chatgpt-privacy-5.jpg"
    ],
-   "copy": "packs/2026-12-30/03-ai-startup/xiaohongshu.md"
+   "copy": "packs/2027-01-01/03-chatgpt-privacy/xiaohongshu.md"
   }
  ],
  "2026-12-31": [
@@ -113,42 +113,80 @@
    "copy": "packs/2026-12-31/03-grok-copy/xiaohongshu.md"
   }
  ],
- "2027-01-01": [
+ "2026-12-30": [
   {
-   "slug": "01-pangram",
-   "title": "改一个词，AI检测器从100% AI变100%真人",
+   "slug": "01-emma",
+   "title": "让AI说100遍A，它崩了，背后竟是真人脸",
    "images": [
-    "packs/2027-01-01/01-pangram/images/01-01-pangram-1.jpg",
-    "packs/2027-01-01/01-pangram/images/02-01-pangram-2.jpg",
-    "packs/2027-01-01/01-pangram/images/03-01-pangram-3.jpg",
-    "packs/2027-01-01/01-pangram/images/04-01-pangram-4.jpg",
-    "packs/2027-01-01/01-pangram/images/05-01-pangram-5.jpg"
+    "packs/2026-12-30/01-emma/images/01-01-emma-1.jpg",
+    "packs/2026-12-30/01-emma/images/02-01-emma-2.jpg",
+    "packs/2026-12-30/01-emma/images/03-01-emma-3.jpg",
+    "packs/2026-12-30/01-emma/images/04-01-emma-4.jpg",
+    "packs/2026-12-30/01-emma/images/05-01-emma-5.jpg"
    ],
-   "copy": "packs/2027-01-01/01-pangram/xiaohongshu.md"
+   "copy": "packs/2026-12-30/01-emma/xiaohongshu.md"
   },
   {
-   "slug": "02-fengji",
-   "title": "冯骥说AI赚的钱该分给每个人，你同意吗",
+   "slug": "02-somebodygpt",
+   "title": "反过来了：真人假装AI答题，网站爆火",
    "images": [
-    "packs/2027-01-01/02-fengji/images/01-02-fengji-1.jpg",
-    "packs/2027-01-01/02-fengji/images/02-02-fengji-2.jpg",
-    "packs/2027-01-01/02-fengji/images/03-02-fengji-3.jpg",
-    "packs/2027-01-01/02-fengji/images/04-02-fengji-4.jpg",
-    "packs/2027-01-01/02-fengji/images/05-02-fengji-5.jpg"
+    "packs/2026-12-30/02-somebodygpt/images/01-02-somebodygpt-1.jpg",
+    "packs/2026-12-30/02-somebodygpt/images/02-02-somebodygpt-2.jpg",
+    "packs/2026-12-30/02-somebodygpt/images/03-02-somebodygpt-3.jpg",
+    "packs/2026-12-30/02-somebodygpt/images/04-02-somebodygpt-4.jpg",
+    "packs/2026-12-30/02-somebodygpt/images/05-02-somebodygpt-5.jpg"
    ],
-   "copy": "packs/2027-01-01/02-fengji/xiaohongshu.md"
+   "copy": "packs/2026-12-30/02-somebodygpt/xiaohongshu.md"
   },
   {
-   "slug": "03-chatgpt-privacy",
-   "title": "隐私开关全关，ChatGPT照样上传你的文件",
+   "slug": "03-ai-startup",
+   "title": "给3个AI各1000美元创业，77小时全亏",
    "images": [
-    "packs/2027-01-01/03-chatgpt-privacy/images/01-03-chatgpt-privacy-1.jpg",
-    "packs/2027-01-01/03-chatgpt-privacy/images/02-03-chatgpt-privacy-2.jpg",
-    "packs/2027-01-01/03-chatgpt-privacy/images/03-03-chatgpt-privacy-3.jpg",
-    "packs/2027-01-01/03-chatgpt-privacy/images/04-03-chatgpt-privacy-4.jpg",
-    "packs/2027-01-01/03-chatgpt-privacy/images/05-03-chatgpt-privacy-5.jpg"
+    "packs/2026-12-30/03-ai-startup/images/01-03-ai-startup-1.jpg",
+    "packs/2026-12-30/03-ai-startup/images/02-03-ai-startup-2.jpg",
+    "packs/2026-12-30/03-ai-startup/images/03-03-ai-startup-3.jpg",
+    "packs/2026-12-30/03-ai-startup/images/04-03-ai-startup-4.jpg",
+    "packs/2026-12-30/03-ai-startup/images/05-03-ai-startup-5.jpg"
    ],
-   "copy": "packs/2027-01-01/03-chatgpt-privacy/xiaohongshu.md"
+   "copy": "packs/2026-12-30/03-ai-startup/xiaohongshu.md"
+  }
+ ],
+ "2026-12-29": [
+  {
+   "slug": "01-ai-wedding",
+   "title": "AI先学会的不是取代你，是摸鱼",
+   "images": [
+    "packs/2026-12-29/01-ai-wedding/images/01-01-ai-wedding-1.jpg",
+    "packs/2026-12-29/01-ai-wedding/images/02-01-ai-wedding-2.jpg",
+    "packs/2026-12-29/01-ai-wedding/images/03-01-ai-wedding-3.jpg",
+    "packs/2026-12-29/01-ai-wedding/images/04-01-ai-wedding-4.jpg",
+    "packs/2026-12-29/01-ai-wedding/images/05-01-ai-wedding-5.jpg"
+   ],
+   "copy": "packs/2026-12-29/01-ai-wedding/xiaohongshu.md"
+  },
+  {
+   "slug": "02-parrot",
+   "title": "教鹦鹉说话，AI把瓜子吃光了",
+   "images": [
+    "packs/2026-12-29/02-parrot/images/01-02-parrot-1.jpg",
+    "packs/2026-12-29/02-parrot/images/02-02-parrot-2.jpg",
+    "packs/2026-12-29/02-parrot/images/03-02-parrot-3.jpg",
+    "packs/2026-12-29/02-parrot/images/04-02-parrot-4.jpg",
+    "packs/2026-12-29/02-parrot/images/05-02-parrot-5.jpg"
+   ],
+   "copy": "packs/2026-12-29/02-parrot/xiaohongshu.md"
+  },
+  {
+   "slug": "03-xiaohongshu-ai",
+   "title": "小红书AI新风口：不拼技术拼烟火气",
+   "images": [
+    "packs/2026-12-29/03-xiaohongshu-ai/images/01-03-xiaohongshu-ai-1.jpg",
+    "packs/2026-12-29/03-xiaohongshu-ai/images/02-03-xiaohongshu-ai-2.jpg",
+    "packs/2026-12-29/03-xiaohongshu-ai/images/03-03-xiaohongshu-ai-3.jpg",
+    "packs/2026-12-29/03-xiaohongshu-ai/images/04-03-xiaohongshu-ai-4.jpg",
+    "packs/2026-12-29/03-xiaohongshu-ai/images/05-03-xiaohongshu-ai-5.jpg"
+   ],
+   "copy": "packs/2026-12-29/03-xiaohongshu-ai/xiaohongshu.md"
   }
  ]
 }

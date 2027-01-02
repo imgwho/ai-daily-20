@@ -1,0 +1,290 @@
+{
+ "series": "AI DAILY",
+ "signature": "zia",
+ "signature_svg": "zia-signature-smooth.svg",
+ "cards": [
+  {
+   "id": "01-ai-gala-1",
+   "title": "全AI跨年晚会\n没一个真人",
+   "corner_svg": "assets/corner-svgs/art-011.svg",
+   "body": "主持、演员、观众都是AI生成，观众还撞脸了。往后翻看阵容。",
+   "footer": "AI DAILY",
+   "icon": "spark",
+   "illustration": {
+    "kind": "embed_image",
+    "image_path": "/home/hatch/workspace/ai-daily-20/packs/2027-01-02/01-ai-gala/assets/media-generation-eye-catching-vertical-editoria-0-85cd5d06-52f8-4dfc-91f9-86efa0a2f331.webp",
+    "width": 978,
+    "crop": [
+     0,
+     0.08,
+     1,
+     0.92
+    ]
+   },
+   "body_size": 44,
+   "title_size": 72
+  },
+  {
+   "id": "01-ai-gala-2",
+   "title": "古人来主持\n跨年晚会",
+   "corner_svg": "assets/corner-svgs/art-018.svg",
+   "body": "关公、花木兰、李清照、苏轼当特约主持，单田芳游本昌AI重现。",
+   "footer": "四格主持阵容",
+   "icon": "people",
+   "illustration": {
+    "kind": "custom_svg",
+    "width": 980,
+    "height": 620,
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#7f1d1d\" stroke=\"#141414\" stroke-width=\"5\"/>\n<g><rect x=\"45\" y=\"45\" width=\"425\" height=\"255\" rx=\"28\" fill=\"#fef3c7\" stroke=\"#141414\" stroke-width=\"6\"/><rect x=\"510\" y=\"45\" width=\"425\" height=\"255\" rx=\"28\" fill=\"#fee2e2\" stroke=\"#141414\" stroke-width=\"6\"/><rect x=\"45\" y=\"330\" width=\"425\" height=\"255\" rx=\"28\" fill=\"#ffedd5\" stroke=\"#141414\" stroke-width=\"6\"/><rect x=\"510\" y=\"330\" width=\"425\" height=\"255\" rx=\"28\" fill=\"#fef9c3\" stroke=\"#141414\" stroke-width=\"6\"/></g>\n<g fill=\"#dc2626\" stroke=\"#141414\" stroke-width=\"5\"><circle cx=\"160\" cy=\"140\" r=\"52\"/><circle cx=\"625\" cy=\"140\" r=\"52\"/><circle cx=\"160\" cy=\"425\" r=\"52\"/><circle cx=\"625\" cy=\"425\" r=\"52\"/></g></svg>",
+    "texts": [
+     {
+      "x": 160,
+      "y": 140,
+      "text": "关",
+      "size": 50,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 330,
+      "y": 140,
+      "text": "关公\n特约主持",
+      "size": 42,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 625,
+      "y": 140,
+      "text": "兰",
+      "size": 50,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 795,
+      "y": 140,
+      "text": "花木兰\n特约主持",
+      "size": 42,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 160,
+      "y": 425,
+      "text": "诗",
+      "size": 50,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 330,
+      "y": 425,
+      "text": "李清照\n特约主持",
+      "size": 42,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 625,
+      "y": 425,
+      "text": "苏",
+      "size": 50,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 795,
+      "y": 425,
+      "text": "苏轼\n特约主持",
+      "size": 42,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     }
+    ]
+   },
+   "body_size": 44,
+   "title_size": 72
+  },
+  {
+   "id": "01-ai-gala-3",
+   "title": "台下观众\n全是复制脸",
+   "corner_svg": "assets/corner-svgs/art-025.svg",
+   "body": "观众也是AI生成的，五官扭曲、多张脸一模一样，撞脸成最大槽点。",
+   "footer": "观众席实拍感",
+   "icon": "grid",
+   "illustration": {
+    "kind": "custom_svg",
+    "width": 980,
+    "height": 620,
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#450a0a\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"130\" cy=\"130\" r=\"62\" fill=\"#fde68a\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"108\" cy=\"118\" r=\"8\" fill=\"#141414\"/><circle cx=\"152\" cy=\"118\" r=\"8\" fill=\"#141414\"/><path d=\"M 106 156 Q 130 174 154 156\" fill=\"none\" stroke=\"#141414\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"310\" cy=\"130\" r=\"62\" fill=\"#fde68a\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"288\" cy=\"118\" r=\"8\" fill=\"#141414\"/><circle cx=\"332\" cy=\"118\" r=\"8\" fill=\"#141414\"/><path d=\"M 286 156 Q 310 174 334 156\" fill=\"none\" stroke=\"#141414\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"490\" cy=\"130\" r=\"62\" fill=\"#fde68a\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"468\" cy=\"118\" r=\"8\" fill=\"#141414\"/><circle cx=\"512\" cy=\"118\" r=\"8\" fill=\"#141414\"/><path d=\"M 466 156 Q 490 174 514 156\" fill=\"none\" stroke=\"#141414\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"670\" cy=\"130\" r=\"62\" fill=\"#fde68a\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"648\" cy=\"118\" r=\"8\" fill=\"#141414\"/><circle cx=\"692\" cy=\"118\" r=\"8\" fill=\"#141414\"/><path d=\"M 646 156 Q 670 174 694 156\" fill=\"none\" stroke=\"#141414\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"850\" cy=\"130\" r=\"62\" fill=\"#fde68a\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"828\" cy=\"118\" r=\"8\" fill=\"#141414\"/><circle cx=\"872\" cy=\"118\" r=\"8\" fill=\"#141414\"/><path d=\"M 826 156 Q 850 174 874 156\" fill=\"none\" stroke=\"#141414\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"300\" r=\"62\" fill=\"#fde68a\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"108\" cy=\"288\" r=\"8\" fill=\"#141414\"/><circle cx=\"152\" cy=\"288\" r=\"8\" fill=\"#141414\"/><path d=\"M 106 326 Q 130 344 154 326\" fill=\"none\" stroke=\"#141414\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"310\" cy=\"300\" r=\"62\" fill=\"#fde68a\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"288\" cy=\"288\" r=\"8\" fill=\"#141414\"/><circle cx=\"332\" cy=\"288\" r=\"8\" fill=\"#141414\"/><path d=\"M 286 326 Q 310 344 334 326\" fill=\"none\" stroke=\"#141414\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"490\" cy=\"300\" r=\"62\" fill=\"#fde68a\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"468\" cy=\"288\" r=\"8\" fill=\"#141414\"/><circle cx=\"512\" cy=\"288\" r=\"8\" fill=\"#141414\"/><path d=\"M 466 326 Q 490 344 514 326\" fill=\"none\" stroke=\"#141414\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"670\" cy=\"300\" r=\"62\" fill=\"#fde68a\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"648\" cy=\"288\" r=\"8\" fill=\"#141414\"/><circle cx=\"692\" cy=\"288\" r=\"8\" fill=\"#141414\"/><path d=\"M 646 326 Q 670 344 694 326\" fill=\"none\" stroke=\"#141414\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"850\" cy=\"300\" r=\"62\" fill=\"#fde68a\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"828\" cy=\"288\" r=\"8\" fill=\"#141414\"/><circle cx=\"872\" cy=\"288\" r=\"8\" fill=\"#141414\"/><path d=\"M 826 326 Q 850 344 874 326\" fill=\"none\" stroke=\"#141414\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"470\" r=\"62\" fill=\"#fde68a\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"108\" cy=\"458\" r=\"8\" fill=\"#141414\"/><circle cx=\"152\" cy=\"458\" r=\"8\" fill=\"#141414\"/><path d=\"M 106 496 Q 130 514 154 496\" fill=\"none\" stroke=\"#141414\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"310\" cy=\"470\" r=\"62\" fill=\"#fde68a\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"288\" cy=\"458\" r=\"8\" fill=\"#141414\"/><circle cx=\"332\" cy=\"458\" r=\"8\" fill=\"#141414\"/><path d=\"M 286 496 Q 310 514 334 496\" fill=\"none\" stroke=\"#141414\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"490\" cy=\"470\" r=\"62\" fill=\"#fde68a\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"468\" cy=\"458\" r=\"8\" fill=\"#141414\"/><circle cx=\"512\" cy=\"458\" r=\"8\" fill=\"#141414\"/><path d=\"M 466 496 Q 490 514 514 496\" fill=\"none\" stroke=\"#141414\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"670\" cy=\"470\" r=\"62\" fill=\"#fde68a\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"648\" cy=\"458\" r=\"8\" fill=\"#141414\"/><circle cx=\"692\" cy=\"458\" r=\"8\" fill=\"#141414\"/><path d=\"M 646 496 Q 670 514 694 496\" fill=\"none\" stroke=\"#141414\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"850\" cy=\"470\" r=\"62\" fill=\"#fde68a\" stroke=\"#141414\" stroke-width=\"5\"/><circle cx=\"828\" cy=\"458\" r=\"8\" fill=\"#141414\"/><circle cx=\"872\" cy=\"458\" r=\"8\" fill=\"#141414\"/><path d=\"M 826 496 Q 850 514 874 496\" fill=\"none\" stroke=\"#141414\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n<rect x=\"290\" y=\"530\" width=\"400\" height=\"68\" rx=\"34\" fill=\"#f59e0b\" stroke=\"#141414\" stroke-width=\"5\"/></svg>",
+    "texts": [
+     {
+      "x": 490,
+      "y": 564,
+      "text": "像复制粘贴",
+      "size": 42,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     }
+    ]
+   },
+   "body_size": 44,
+   "title_size": 72
+  },
+  {
+   "id": "01-ai-gala-4",
+   "title": "开场就标注\n本节目AI生成",
+   "corner_svg": "assets/corner-svgs/art-032.svg",
+   "body": "爱奇艺制作、安徽卫视转播，艺人形象官方称已获授权。",
+   "footer": "节目单",
+   "icon": "doc",
+   "illustration": {
+    "kind": "custom_svg",
+    "width": 980,
+    "height": 620,
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#fef3c7\" stroke=\"#141414\" stroke-width=\"5\"/>\n<rect x=\"230\" y=\"35\" width=\"520\" height=\"550\" rx=\"22\" fill=\"#fffdf5\" stroke=\"#dc2626\" stroke-width=\"8\"/>\n<g stroke=\"#fca5a5\" stroke-width=\"7\" stroke-linecap=\"round\"><line x1=\"300\" y1=\"245\" x2=\"680\" y2=\"245\"/><line x1=\"300\" y1=\"330\" x2=\"680\" y2=\"330\"/><line x1=\"300\" y1=\"415\" x2=\"600\" y2=\"415\"/></g>\n<circle cx=\"130\" cy=\"140\" r=\"70\" fill=\"#dc2626\" stroke=\"#141414\" stroke-width=\"6\"/><circle cx=\"855\" cy=\"470\" r=\"70\" fill=\"#f59e0b\" stroke=\"#141414\" stroke-width=\"6\"/>\n<rect x=\"330\" y=\"485\" width=\"320\" height=\"72\" rx=\"36\" fill=\"#7f1d1d\"/></svg>",
+    "texts": [
+     {
+      "x": 490,
+      "y": 115,
+      "text": "节目单",
+      "size": 54,
+      "role": "bold",
+      "color": "#dc2626",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 490,
+      "y": 175,
+      "text": "抱抱你自己",
+      "size": 38,
+      "role": "bold",
+      "color": "#92400e",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 490,
+      "y": 285,
+      "text": "AI主持报幕",
+      "size": 44,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 490,
+      "y": 370,
+      "text": "AI艺人登台",
+      "size": 44,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 490,
+      "y": 521,
+      "text": "国内首个全AI",
+      "size": 40,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 130,
+      "y": 140,
+      "text": "福",
+      "size": 52,
+      "role": "bold",
+      "color": "#fde68a",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 855,
+      "y": 470,
+      "text": "乐",
+      "size": 52,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     }
+    ]
+   },
+   "body_size": 44,
+   "title_size": 72
+  },
+  {
+   "id": "01-ai-gala-5",
+   "title": "没真人的晚会\n你会看吗",
+   "corner_svg": "assets/corner-svgs/art-039.svg",
+   "body": "晚会的热闹一半来自即兴和失误，全是生成画面还守着倒数吗？",
+   "footer": "投票讨论",
+   "icon": "vs",
+   "illustration": {
+    "kind": "custom_svg",
+    "width": 980,
+    "height": 620,
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#7f1d1d\" stroke=\"#141414\" stroke-width=\"5\"/>\n<rect x=\"90\" y=\"110\" width=\"800\" height=\"120\" rx=\"28\" fill=\"#fef3c7\" stroke=\"#141414\" stroke-width=\"6\"/>\n<rect x=\"90\" y=\"280\" width=\"800\" height=\"120\" rx=\"28\" fill=\"#fee2e2\" stroke=\"#141414\" stroke-width=\"6\"/>\n<rect x=\"120\" y=\"178\" width=\"520\" height=\"34\" rx=\"17\" fill=\"#dc2626\"/><rect x=\"120\" y=\"348\" width=\"300\" height=\"34\" rx=\"17\" fill=\"#f59e0b\"/>\n<rect x=\"240\" y=\"470\" width=\"500\" height=\"88\" rx=\"44\" fill=\"#f59e0b\" stroke=\"#141414\" stroke-width=\"6\"/></svg>",
+    "texts": [
+     {
+      "x": 490,
+      "y": 140,
+      "text": "新鲜，想看",
+      "size": 46,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 490,
+      "y": 310,
+      "text": "没人味，不看",
+      "size": 46,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 490,
+      "y": 514,
+      "text": "评论区站队",
+      "size": 44,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     }
+    ]
+   },
+   "body_size": 44,
+   "title_size": 72
+  }
+ ]
+}

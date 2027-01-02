@@ -1,0 +1,370 @@
+{
+ "series": "AI DAILY",
+ "signature": "zia",
+ "signature_svg": "zia-signature-smooth.svg",
+ "cards": [
+  {
+   "id": "02-ecovacs-1",
+   "title": "元旦第一天\n机器人罢工了",
+   "corner_svg": "assets/corner-svgs/art-013.svg",
+   "body": "扫地机集体离线，客服排队超700人。往后翻看时间线。",
+   "footer": "AI DAILY",
+   "icon": "clock",
+   "illustration": {
+    "kind": "embed_image",
+    "image_path": "/home/hatch/workspace/ai-daily-20/packs/2027-01-02/02-ecovacs/assets/media-generation-eye-catching-vertical-editoria-0-6a0439d6-82e1-47f7-83f3-77802799dd02.webp",
+    "width": 978,
+    "crop": [
+     0,
+     0.08,
+     1,
+     0.92
+    ]
+   },
+   "body_size": 44,
+   "title_size": 72
+  },
+  {
+   "id": "02-ecovacs-2",
+   "title": "元旦这一天\n它放假了",
+   "corner_svg": "assets/corner-svgs/art-020.svg",
+   "body": "下午集体离线，晚上后台修复，20点27分后陆续恢复使用。",
+   "footer": "元旦时间线",
+   "icon": "clock",
+   "illustration": {
+    "kind": "custom_svg",
+    "width": 980,
+    "height": 620,
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#ecfdf5\" stroke=\"#141414\" stroke-width=\"5\"/>\n<line x1=\"90\" y1=\"320\" x2=\"890\" y2=\"320\" stroke=\"#0f766e\" stroke-width=\"12\" stroke-linecap=\"round\"/>\n<g><circle cx=\"170\" cy=\"320\" r=\"74\" fill=\"#f97316\"/><circle cx=\"410\" cy=\"320\" r=\"74\" fill=\"#e63946\"/><circle cx=\"650\" cy=\"320\" r=\"74\" fill=\"#0f766e\"/><circle cx=\"850\" cy=\"320\" r=\"58\" fill=\"#141414\"/></g>\n<g><rect x=\"60\" y=\"85\" width=\"220\" height=\"100\" rx=\"22\" fill=\"#ffffff\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"300\" y=\"85\" width=\"220\" height=\"100\" rx=\"22\" fill=\"#ffffff\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"540\" y=\"85\" width=\"220\" height=\"100\" rx=\"22\" fill=\"#ffffff\" stroke=\"#141414\" stroke-width=\"5\"/></g>\n<rect x=\"240\" y=\"475\" width=\"500\" height=\"85\" rx=\"42\" fill=\"#0f766e\"/></svg>",
+    "texts": [
+     {
+      "x": 170,
+      "y": 320,
+      "text": "离线",
+      "size": 44,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 410,
+      "y": 320,
+      "text": "排队",
+      "size": 44,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 650,
+      "y": 320,
+      "text": "修复",
+      "size": 44,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 850,
+      "y": 320,
+      "text": "✓",
+      "size": 48,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 170,
+      "y": 135,
+      "text": "下午\n集体掉线",
+      "size": 38,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 410,
+      "y": 135,
+      "text": "客服\n超700人",
+      "size": 38,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 650,
+      "y": 135,
+      "text": "约19点\n处理后台",
+      "size": 38,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 490,
+      "y": 517,
+      "text": "官方：后台异常",
+      "size": 42,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     }
+    ]
+   },
+   "body_size": 44,
+   "title_size": 72
+  },
+  {
+   "id": "02-ecovacs-3",
+   "title": "按键按不动\n手动也不行",
+   "corner_svg": "assets/corner-svgs/art-027.svg",
+   "body": "不只是App离线，部分机器配网键和AUTO键也无响应。",
+   "footer": "手机界面",
+   "icon": "traffic",
+   "illustration": {
+    "kind": "custom_svg",
+    "width": 980,
+    "height": 620,
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#0f766e\" stroke=\"#141414\" stroke-width=\"5\"/>\n<rect x=\"300\" y=\"30\" width=\"380\" height=\"560\" rx=\"46\" fill=\"#fffdf5\" stroke=\"#141414\" stroke-width=\"7\"/>\n<rect x=\"440\" y=\"52\" width=\"100\" height=\"16\" rx=\"8\" fill=\"#141414\"/>\n<circle cx=\"490\" cy=\"190\" r=\"78\" fill=\"#fee2e2\" stroke=\"#141414\" stroke-width=\"6\"/>\n<g><rect x=\"345\" y=\"320\" width=\"290\" height=\"82\" rx=\"20\" fill=\"#ffedd5\" stroke=\"#141414\" stroke-width=\"4\"/><rect x=\"345\" y=\"428\" width=\"290\" height=\"82\" rx=\"20\" fill=\"#d1fae5\" stroke=\"#141414\" stroke-width=\"4\"/></g>\n<circle cx=\"150\" cy=\"170\" r=\"70\" fill=\"#f97316\" stroke=\"#141414\" stroke-width=\"6\"/><circle cx=\"835\" cy=\"455\" r=\"70\" fill=\"#f4c542\" stroke=\"#141414\" stroke-width=\"6\"/></svg>",
+    "texts": [
+     {
+      "x": 490,
+      "y": 190,
+      "text": "离线",
+      "size": 52,
+      "role": "bold",
+      "color": "#e63946",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 490,
+      "y": 361,
+      "text": "配网失败",
+      "size": 44,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 490,
+      "y": 469,
+      "text": "AUTO无响应",
+      "size": 42,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 150,
+      "y": 170,
+      "text": "罢",
+      "size": 50,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 835,
+      "y": 455,
+      "text": "工",
+      "size": 50,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     }
+    ]
+   },
+   "body_size": 44,
+   "title_size": 72
+  },
+  {
+   "id": "02-ecovacs-4",
+   "title": "官方给的办法\n重启等2分钟",
+   "corner_svg": "assets/corner-svgs/art-034.svg",
+   "body": "放信号好的地方、关机再开机。受影响机型数量官方没公布。",
+   "footer": "故障小票",
+   "icon": "doc",
+   "illustration": {
+    "kind": "custom_svg",
+    "width": 980,
+    "height": 620,
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#fff7ed\" stroke=\"#141414\" stroke-width=\"5\"/>\n<rect x=\"285\" y=\"35\" width=\"410\" height=\"545\" rx=\"16\" fill=\"#ffffff\" stroke=\"#141414\" stroke-width=\"6\"/>\n<g stroke=\"#fed7aa\" stroke-width=\"7\" stroke-linecap=\"round\"><line x1=\"340\" y1=\"225\" x2=\"640\" y2=\"225\"/><line x1=\"340\" y1=\"305\" x2=\"640\" y2=\"305\"/><line x1=\"340\" y1=\"385\" x2=\"560\" y2=\"385\"/></g>\n<circle cx=\"145\" cy=\"180\" r=\"72\" fill=\"#0f766e\" stroke=\"#141414\" stroke-width=\"6\"/><circle cx=\"840\" cy=\"440\" r=\"72\" fill=\"#e63946\" stroke=\"#141414\" stroke-width=\"6\"/>\n<rect x=\"355\" y=\"460\" width=\"270\" height=\"76\" rx=\"38\" fill=\"#141414\"/></svg>",
+    "texts": [
+     {
+      "x": 490,
+      "y": 110,
+      "text": "故障单",
+      "size": 52,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 490,
+      "y": 168,
+      "text": "后台异常",
+      "size": 38,
+      "role": "bold",
+      "color": "#c2410c",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 490,
+      "y": 265,
+      "text": "重启机器",
+      "size": 44,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 490,
+      "y": 345,
+      "text": "等2分钟再用",
+      "size": 44,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 490,
+      "y": 498,
+      "text": "不是全部中招",
+      "size": 40,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 145,
+      "y": 180,
+      "text": "修",
+      "size": 50,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 840,
+      "y": 440,
+      "text": "?",
+      "size": 54,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     }
+    ]
+   },
+   "body_size": 44,
+   "title_size": 72
+  },
+  {
+   "id": "02-ecovacs-5",
+   "title": "买扫地机\n先问这三句",
+   "corner_svg": "assets/corner-svgs/art-042.svg",
+   "body": "厂家服务器一崩就成摆设？本地功能比参数更重要。",
+   "footer": "避坑清单",
+   "icon": "check",
+   "illustration": {
+    "kind": "custom_svg",
+    "width": 980,
+    "height": 620,
+    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 620\" width=\"980\" height=\"620\"><rect x=\"6\" y=\"6\" width=\"968\" height=\"608\" rx=\"36\" fill=\"#134e4a\" stroke=\"#141414\" stroke-width=\"5\"/>\n<g><rect x=\"90\" y=\"70\" width=\"800\" height=\"110\" rx=\"26\" fill=\"#ecfdf5\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"90\" y=\"215\" width=\"800\" height=\"110\" rx=\"26\" fill=\"#ffedd5\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"90\" y=\"360\" width=\"800\" height=\"110\" rx=\"26\" fill=\"#fef9c3\" stroke=\"#141414\" stroke-width=\"5\"/></g>\n<g fill=\"#0f766e\"><circle cx=\"170\" cy=\"125\" r=\"38\"/><circle cx=\"170\" cy=\"270\" r=\"38\"/><circle cx=\"170\" cy=\"415\" r=\"38\"/></g>\n<rect x=\"240\" y=\"505\" width=\"500\" height=\"78\" rx=\"39\" fill=\"#f97316\" stroke=\"#141414\" stroke-width=\"5\"/></svg>",
+    "texts": [
+     {
+      "x": 540,
+      "y": 125,
+      "text": "断网能手动扫吗",
+      "size": 46,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 540,
+      "y": 270,
+      "text": "本地功能扎实吗",
+      "size": 46,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 540,
+      "y": 415,
+      "text": "客服响应快吗",
+      "size": 46,
+      "role": "bold",
+      "color": "ink",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 170,
+      "y": 125,
+      "text": "1",
+      "size": 44,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 170,
+      "y": 270,
+      "text": "2",
+      "size": 44,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 170,
+      "y": 415,
+      "text": "3",
+      "size": 44,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     },
+     {
+      "x": 490,
+      "y": 544,
+      "text": "你家罢工了吗",
+      "size": 42,
+      "role": "bold",
+      "color": "#ffffff",
+      "anchor": "mm",
+      "align": "center"
+     }
+    ]
+   },
+   "body_size": 44,
+   "title_size": 72
+  }
+ ]
+}
